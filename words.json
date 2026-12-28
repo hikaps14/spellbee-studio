@@ -13,8 +13,8 @@
     "origin": "Medieval French esbaiss-, stem of esbair to be astonished, from ex- +baer to open wide, gape",
     "sentence": "",
     "pron_mw": "ə-ˈbash",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/1_abashed.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 2,
@@ -47,8 +47,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "-ˈlish-nəst",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/3_abolitionists.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 4,
@@ -64,8 +64,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˌab-ə-ˈrij-nəl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/aboriginal-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/4_aboriginal.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 5,
@@ -98,8 +98,8 @@
     "origin": "",
     "sentence": "the _____ of a gift, office, doctrine, etc.",
     "pron_mw": "ik-ˈsep-təns",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/acceptance-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/6_acceptance.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 7,
@@ -251,8 +251,8 @@
     "origin": "from earlier addle rotten, empty, from Old English adela filth",
     "sentence": "_____ eggs",
     "pron_mw": "ˈad-l",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/addle-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/15_addle.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 16,
@@ -370,8 +370,8 @@
     "origin": "Latin agitare, from agere to drive, act, do",
     "sentence": "water agitated by wind",
     "pron_mw": "ˈaj-ə-ˌtāt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/agitation-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/22_agitation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 23,
@@ -489,8 +489,8 @@
     "origin": "Medieval French, from Late Latin amicabilis friendly, from Latin amicus friend",
     "sentence": "an amiable comedy",
     "pron_mw": "ˈā-mē-ə-bəl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/29_amiably.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 30,
@@ -591,8 +591,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/35_ancho.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 36,
@@ -659,8 +659,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˌant-i-ˈklī-ˌmaks",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/39_anticlimactic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 40,
@@ -710,8 +710,8 @@
     "origin": "Latin apparent-, apparens, from apparēre to appear",
     "sentence": "the flaw in the material was apparent",
     "pron_mw": "ə-ˈpar-ənt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/apparently-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/42_apparently.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 43,
@@ -812,8 +812,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈär-thər",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/48_arthurian.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 49,
@@ -846,8 +846,8 @@
     "origin": "Middle English astoned, past participle of astonen to astonish, from Medieval French estoner",
     "sentence": "",
     "pron_mw": "ə-ˈstau̇nd",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/50_astounding.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 51,
@@ -880,8 +880,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/52_aswoon.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 53,
@@ -914,8 +914,8 @@
     "origin": "Late Latin atrophia, from Greek, from atrophos ill fed, from a- + trephein to nourish",
     "sentence": "",
     "pron_mw": "ˈa-trə-fē",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/54_atrophy.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 55,
@@ -948,8 +948,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/56_attendee.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 57,
@@ -1016,8 +1016,8 @@
     "origin": "French",
     "sentence": "an _____ of words",
     "pron_mw": "ˈav-ə-ˌlanch",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/avalanche-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/60_avalanche.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 61,
@@ -1135,8 +1135,8 @@
     "origin": "",
     "sentence": "a soldier's baptism of fire",
     "pron_mw": "ˈbap-ˌtiz-əm",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/67_baptismal.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 68,
@@ -1169,8 +1169,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/69_begirdle.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 70,
@@ -1220,8 +1220,8 @@
     "origin": "",
     "sentence": "her performance bespeaks much practice",
     "pron_mw": "bi-ˈspēk",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/72_bespoke.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 73,
@@ -1237,8 +1237,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "bi-ˈwich",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/73_bewitched.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 74,
@@ -1271,8 +1271,8 @@
     "origin": "Latin blandus",
     "sentence": "a bland smile",
     "pron_mw": "ˈbland",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/75_blandest.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 76,
@@ -1356,8 +1356,8 @@
     "origin": "",
     "sentence": "The student body consisted primarily of _____, except for a few children belonging to the school staff.",
     "pron_mw": "ˈbōrd-ər",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/80_boarders.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 81,
@@ -1407,8 +1407,8 @@
     "origin": "origin unknown",
     "sentence": "",
     "pron_mw": "ˌbu̇g-ē-ˈwu̇g-ē",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/83_boogie_woogie.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 84,
@@ -1577,8 +1577,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈbən-jē",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/bungee-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/93_bungee.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 94,
@@ -1611,8 +1611,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/95_buzzworthy.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 96,
@@ -1645,8 +1645,8 @@
     "origin": "Middle French dialect caboche, literally, head",
     "sentence": "",
     "pron_mw": "ˈkab-ij",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/cabbage-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/97_cabbage.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 98,
@@ -1730,8 +1730,8 @@
     "origin": "Middle French capacité, from Latin capacitas, from capax capacious",
     "sentence": "the seating _____ of a room",
     "pron_mw": "kə-ˈpas-ət-ē",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/capacity-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/102_capacity.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 103,
@@ -1747,8 +1747,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈkap-ət-l-əst",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/103_capitalist.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 104,
@@ -1764,8 +1764,8 @@
     "origin": "",
     "sentence": "music that _____ everybody who heard it",
     "pron_mw": "ˈkap-tə-ˌvāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/104_captivated.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 105,
@@ -1917,8 +1917,8 @@
     "origin": "Latin celebrare to frequent, celebrate, from celeber much frequented, famous",
     "sentence": "celebrate a mass",
     "pron_mw": "ˈsel-ə-ˌbrāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/113_celebratory.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 114,
@@ -1934,8 +1934,8 @@
     "origin": "Medieval French, from Latin caelestis, from caelum sky, heaven",
     "sentence": "_____ beings",
     "pron_mw": "sə-ˈles-chəl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/celestial-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/114_celestial.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 115,
@@ -2070,8 +2070,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/122_cidery.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 123,
@@ -2087,8 +2087,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/123_cinderella.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 124,
@@ -2104,8 +2104,8 @@
     "origin": "Medieval French circuite, from Latin circuitus, from circuire to go around, from circum around + ire to go",
     "sentence": "the _____ of the earth around the sun",
     "pron_mw": "ˈsər-kət",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/circuit-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/124_circuit.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 125,
@@ -2189,8 +2189,8 @@
     "origin": "",
     "sentence": "The villain kidnapping the love interest in a film is a bit of a _____.",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/clich%C3%A9-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/129_clich.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 130,
@@ -2206,8 +2206,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/130_clickbait.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 131,
@@ -2274,8 +2274,8 @@
     "origin": "",
     "sentence": "_____ waters",
     "pron_mw": "ˈkōst-l",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/134_coastal.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 135,
@@ -2291,8 +2291,8 @@
     "origin": "Old English coccel",
     "sentence": "",
     "pron_mw": "ˈkäk-əl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/135_cockles.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 136,
@@ -2308,8 +2308,8 @@
     "origin": "",
     "sentence": "_____ can be a useful part of the creative process.",
     "pron_mw": "kə-ˈlab-ə-ˌrāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/136_collaboration.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 137,
@@ -2478,8 +2478,8 @@
     "origin": "Medieval French compeller, from Latin compellere, from com- + pellere to drive",
     "sentence": "compel obedience",
     "pron_mw": "kəm-ˈpel",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/compelling-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/146_compelling.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 147,
@@ -2597,8 +2597,8 @@
     "origin": "Latin condimentum, from condire to season",
     "sentence": "",
     "pron_mw": "ˈkän-də-mənt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/153_condiments.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 154,
@@ -2665,8 +2665,8 @@
     "origin": "Middle French confronter to border on, confront, derived from Latin com- + frons forehead, front",
     "sentence": "confront an enemy",
     "pron_mw": "kən-ˈfrənt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/confrontation-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/157_confrontation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 158,
@@ -2682,8 +2682,8 @@
     "origin": "",
     "sentence": "a _____ artist",
     "pron_mw": "kən-ˈsid-ər-bəl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/considerable-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/158_considerable.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 159,
@@ -2716,8 +2716,8 @@
     "origin": "",
     "sentence": "_____ with criminals",
     "pron_mw": "kən-ˈsȯrt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/160_consorting.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 161,
@@ -2733,8 +2733,8 @@
     "origin": "",
     "sentence": "legal _____",
     "pron_mw": "kən-ˈstrānt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/161_constraints.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 162,
@@ -2750,8 +2750,8 @@
     "origin": "Latin contaminare",
     "sentence": "",
     "pron_mw": "kən-ˈtam-ə-ˌnāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/162_contamination.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 163,
@@ -2801,8 +2801,8 @@
     "origin": "Middle French contester, from Latin contestari to call to witness, contest (a lawsuit), from com- + testis witness",
     "sentence": "a _____ territory",
     "pron_mw": "kən-ˈtest",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/165_contested.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 166,
@@ -2852,8 +2852,8 @@
     "origin": "",
     "sentence": "_____ statements",
     "pron_mw": "ˌkän-trə-ˈdik-tə-rē",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/contradictory-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/168_contradictory.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 169,
@@ -2954,8 +2954,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/174_cookie_cutter.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 175,
@@ -3022,8 +3022,8 @@
     "origin": "",
     "sentence": "corny jokes",
     "pron_mw": "ˈkȯr-nē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/178_cornily.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 179,
@@ -3090,8 +3090,8 @@
     "origin": "",
     "sentence": "was _____ by the accident",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/crippled-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/182_crippled.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 183,
@@ -3107,8 +3107,8 @@
     "origin": "Greek kritērion, from krinein to judge, decide",
     "sentence": "",
     "pron_mw": "krī-ˈtir-ē-ən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/183_criteria.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 184,
@@ -3124,8 +3124,8 @@
     "origin": "",
     "sentence": "some people are too quick to criticize",
     "pron_mw": "ˈkrit-ə-ˌsīz",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/184_criticized.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 185,
@@ -3226,8 +3226,8 @@
     "origin": "Medieval French cymbele, from Latin cymbalum, from Greek kymbalon, from kymbē bowl",
     "sentence": "",
     "pron_mw": "ˈsim-bəl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/cymbals-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/190_cymbals.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 191,
@@ -3243,8 +3243,8 @@
     "origin": "Latin definitus, past participle of definire to define",
     "sentence": "a definite period of time",
     "pron_mw": "ˈdef-nət",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/definitely-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/191_definitely.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 192,
@@ -3277,8 +3277,8 @@
     "origin": "de- + -mote (as in promote)",
     "sentence": "",
     "pron_mw": "di-ˈmōt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/193_demoted.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 194,
@@ -3294,8 +3294,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/194_demothball.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 195,
@@ -3311,8 +3311,8 @@
     "origin": "French déployer, from Latin displicare to scatter, from dis- + plicare to fold",
     "sentence": "troops deployed for battle",
     "pron_mw": "di-ˈplȯi",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/195_deployment.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 196,
@@ -3379,8 +3379,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/199_diddly_squat.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 200,
@@ -3396,8 +3396,8 @@
     "origin": "Latin digressus, past participle of digredi to go off, digress, from dis- + gradi to step, go",
     "sentence": "The lectures included lengthy _____ on topics ranging from the professor's dog to the meaning of life.",
     "pron_mw": "dī-ˈgres",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/200_digression.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 201,
@@ -3515,8 +3515,8 @@
     "origin": "French, from Medieval Latin districtus jurisdiction, district, from distringere to force to satisfy an obligation by means of seizing property, from Latin, to draw apart, detain",
     "sentence": "school _____",
     "pron_mw": "ˈdis-trikt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/districts-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/207_districts.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 208,
@@ -3600,8 +3600,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/212_donatee.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 213,
@@ -3617,8 +3617,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/213_donatio.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 214,
@@ -3634,8 +3634,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/214_doneness.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 215,
@@ -3651,8 +3651,8 @@
     "origin": "",
     "sentence": "a criminal _____ to death",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/doomed-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/215_doomed.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 216,
@@ -3685,8 +3685,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈdram-ə-ˌtīz",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/217_dramatization.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 218,
@@ -3702,8 +3702,8 @@
     "origin": "Old English drencan",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/218_drenched.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 219,
@@ -3719,8 +3719,8 @@
     "origin": "from drib to dribble",
     "sentence": "replies dribbled in",
     "pron_mw": "ˈdrib-əl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/219_dribbles.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 220,
@@ -3804,8 +3804,8 @@
     "origin": "Medieval French aigre sharp, sour, keen, from Latin acer",
     "sentence": "",
     "pron_mw": "ˈē-gər",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/eagerly-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/224_eagerly.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 225,
@@ -3838,8 +3838,8 @@
     "origin": "",
     "sentence": "an earnest request",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/earnestly-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/226_earnestly.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 227,
@@ -3855,8 +3855,8 @@
     "origin": "Greek eklektikos, from eklegein to select, from ex out + legein to gather",
     "sentence": "_____ taste in music",
     "pron_mw": "e-ˈklek-tik",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/eclectic-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/227_eclectic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 228,
@@ -3940,8 +3940,8 @@
     "origin": "",
     "sentence": "a substance elaborated by a gland",
     "pron_mw": "i-ˈlab-ə-ˌrāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/232_elaborative.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 233,
@@ -3991,8 +3991,8 @@
     "origin": "Latin elicitus, past participle of elicere to elicit, from e- + lacere to allure",
     "sentence": "elicit the truth from an unwilling witness",
     "pron_mw": "i-ˈlis-ət",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/235_elicitation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 236,
@@ -4008,8 +4008,8 @@
     "origin": "Late Latin eligibilis, from Latin eligere to choose",
     "sentence": "eligible candidates",
     "pron_mw": "ˈel-ə-jə-bəl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/236_eligibility.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 237,
@@ -4076,8 +4076,8 @@
     "origin": "Latin emancipare, from e- + mancipare to transfer ownership of, from manceps purchaser, from manus hand + capere to take",
     "sentence": "",
     "pron_mw": "i-ˈman-sə-ˌpāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/240_emancipatory.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 241,
@@ -4110,8 +4110,8 @@
     "origin": "Medieval French embesiller to make away with, from en- + besiller to steal, plunder",
     "sentence": "embezzled thousands of dollars",
     "pron_mw": "im-ˈbez-əl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/embezzlement-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/242_embezzlement.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 243,
@@ -4127,8 +4127,8 @@
     "origin": "",
     "sentence": "a name _____ in history",
     "pron_mw": "im-ˈblāz-n",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/243_emblazoned.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 244,
@@ -4161,8 +4161,8 @@
     "origin": "",
     "sentence": "her generosity endeared her to the public",
     "pron_mw": "in-ˈdiər",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/endearing-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/245_endearing.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 246,
@@ -4178,8 +4178,8 @@
     "origin": "Latin enervare, from e- + nervus sinew",
     "sentence": "After being laid off three times in a row, she felt too _____ to look for another job.",
     "pron_mw": "ˈen-ər-ˌvāt",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/246_enervate.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 247,
@@ -4263,8 +4263,8 @@
     "origin": "",
     "sentence": "The _____ of the victims in the wreckage made rescue difficult.",
     "pron_mw": "in-ˈtrap",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/251_entrapment.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 252,
@@ -4314,8 +4314,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈen-vē-ə-bəl",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/254_enviable.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 255,
@@ -4535,8 +4535,8 @@
     "origin": "",
     "sentence": "the largest animal in _____",
     "pron_mw": "ig-ˈzis-təns",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/existence-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/267_existence.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 268,
@@ -4586,8 +4586,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ik-ˈspen-di-chər",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/270_expenditures.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 271,
@@ -4688,8 +4688,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/276_extraordinaire.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 277,
@@ -4705,8 +4705,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/277_fadeaway.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 278,
@@ -4773,8 +4773,8 @@
     "origin": "",
     "sentence": "The _____ of the Ring",
     "pron_mw": "ˈfel-ō-ˌship",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/281_fellowship.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 282,
@@ -4790,8 +4790,8 @@
     "origin": "",
     "sentence": "The defendant must show that any bail money he hopes to post did not come from the _____ means.",
     "pron_mw": "ˈfel-ə-nē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/282_felonious.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 283,
@@ -4807,8 +4807,8 @@
     "origin": "Latin fervens, present participle of fervēre to boil, be hot",
     "sentence": "",
     "pron_mw": "ˈfər-vənt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/283_fervently.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 284,
@@ -4858,8 +4858,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈfēn-dish",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/286_fiendishly.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 287,
@@ -4909,8 +4909,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈflē-sē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/289_fleeciness.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 290,
@@ -4926,8 +4926,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/290_flexitarian.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 291,
@@ -4943,8 +4943,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/291_flipperling.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 292,
@@ -4960,8 +4960,8 @@
     "origin": "Latin floridus blooming, flowery, from florēre to blossom, flourish",
     "sentence": "florid writing",
     "pron_mw": "ˈflȯr-əd",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/292_floridly.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 293,
@@ -5011,8 +5011,8 @@
     "origin": "Latin fluctuare, from fluctus flow, wave, from fluere to flow",
     "sentence": "the market fluctuated wildly",
     "pron_mw": "ˈflək-chə-ˌwāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/295_fluctuation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 296,
@@ -5113,8 +5113,8 @@
     "origin": "perhaps from German dialect fuseln to work carelessly",
     "sentence": "",
     "pron_mw": "ˈfü-zəl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/foozle-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/301_foozle.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 302,
@@ -5164,8 +5164,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/304_forensics.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 305,
@@ -5198,8 +5198,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/306_forgeable.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 307,
@@ -5249,8 +5249,8 @@
     "origin": "Late Latin fractio act of breaking, from Latin frangere to break",
     "sentence": "a small fraction of the voters",
     "pron_mw": "ˈfrak-shən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/309_fractions.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 310,
@@ -5283,8 +5283,8 @@
     "origin": "Medieval French freier, froier to rub, from Latin fricare",
     "sentence": "cutoff jeans with frayed edges",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/311_fraying.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 312,
@@ -5300,8 +5300,8 @@
     "origin": "origin unknown",
     "sentence": "movie freaks",
     "pron_mw": "ˈfrēk",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/312_freakishly.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 313,
@@ -5317,8 +5317,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/313_freegan.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 314,
@@ -5351,8 +5351,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/315_fribble.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 316,
@@ -5368,8 +5368,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/316_frisket.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 317,
@@ -5419,8 +5419,8 @@
     "origin": "",
     "sentence": "a furious wind",
     "pron_mw": "ˈfyu̇r-ē-əs",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/furiously-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/319_furiously.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 320,
@@ -5436,8 +5436,8 @@
     "origin": "Latin futilis, brittle, pointless",
     "sentence": "a futile struggle",
     "pron_mw": "ˈfyüt-l",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/320_futility.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 321,
@@ -5538,8 +5538,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/326_gardenesque.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 327,
@@ -5606,8 +5606,8 @@
     "origin": "perhaps from obsolete gaw to stare",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/330_gawkers.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 331,
@@ -5640,8 +5640,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/332_generalisation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 333,
@@ -5708,8 +5708,8 @@
     "origin": "Middle English gastly, from gasten to terrify",
     "sentence": "a _____ crime",
     "pron_mw": "ˈgast-lē",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ghastly-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/336_ghastly.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 337,
@@ -5776,8 +5776,8 @@
     "origin": "Old English glisnian",
     "sentence": "",
     "pron_mw": "ˈglis-n",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/340_glisten.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 341,
@@ -5810,8 +5810,8 @@
     "origin": "probably from knurl",
     "sentence": "",
     "pron_mw": "ˈnärl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/342_gnarled.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 343,
@@ -5827,8 +5827,8 @@
     "origin": "French",
     "sentence": "",
     "pron_mw": "ˈnōm",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/gnome-1-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/343_gnome.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 344,
@@ -5878,8 +5878,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/googly-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/346_googly.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 347,
@@ -5912,8 +5912,8 @@
     "origin": "",
     "sentence": "Review the work thoroughly and make sure there are no _____.",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/348_gotcha.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 349,
@@ -5963,8 +5963,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/351_grandomania.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 352,
@@ -5997,8 +5997,8 @@
     "origin": "Middle French gratifier to reward, from Latin gratificari to show kindness to, from gratus pleasing + -ificari, passive of -ificare -ify",
     "sentence": "gratify a whim",
     "pron_mw": "ˈgrat-ə-ˌfī",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/gratifying-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/353_gratifying.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 354,
@@ -6031,8 +6031,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/355_griefful.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 356,
@@ -6116,8 +6116,8 @@
     "origin": "",
     "sentence": "Do not make such _____ changes to the settings; instead, adjust the knobs carefully, a bit at a time.",
     "pron_mw": "hap-ˈhaz-ərd",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/haphazard-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/360_haphazard.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 361,
@@ -6167,8 +6167,8 @@
     "origin": "",
     "sentence": "harrowed by grief",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/363_harrowing.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 364,
@@ -6201,8 +6201,8 @@
     "origin": "Medieval French hanter",
     "sentence": "this will come back to haunt us",
     "pron_mw": "ˈhȯnt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/haunted-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/365_haunted.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 366,
@@ -6252,8 +6252,8 @@
     "origin": "Middle English hekelen to dress flax, scratch, from heckele hackle",
     "sentence": "heckled the speaker",
     "pron_mw": "ˈhek-əl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/368_hecklers.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 369,
@@ -6269,8 +6269,8 @@
     "origin": "",
     "sentence": "_____ the citizens' awareness",
     "pron_mw": "ˈhīt-n",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/heightened-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/369_heightened.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 370,
@@ -6354,8 +6354,8 @@
     "origin": "origin unknown",
     "sentence": "I'm going to Wawa to get a hoagie for lunch.",
     "pron_mw": "ˈhō-gē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/374_hoagies.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 375,
@@ -6388,8 +6388,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/376_hollywoodize.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 377,
@@ -6405,8 +6405,8 @@
     "origin": "",
     "sentence": "homesteaded in Alaska",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/377_homesteader.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 378,
@@ -6558,8 +6558,8 @@
     "origin": "Latin illustrare, from in- + lustrare to purify, make bright",
     "sentence": "illustrate an argument with documented evidence",
     "pron_mw": "ˈil-ə-ˌstrāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/386_illustrator.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 387,
@@ -6592,8 +6592,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "-ˌment",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/implementation-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/388_implementation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 389,
@@ -6609,8 +6609,8 @@
     "origin": "",
     "sentence": "an _____ building",
     "pron_mw": "im-ˈpō-zing",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/imposing-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/389_imposing.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 390,
@@ -6677,8 +6677,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˌin-flü-ˈen-chəl",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/393_influential.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 394,
@@ -6745,8 +6745,8 @@
     "origin": "Latin insistere to stand upon, insist, from in- + sistere to stand",
     "sentence": "insists on punctuality",
     "pron_mw": "in-ˈsist",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/insisted-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/397_insisted.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 398,
@@ -6898,8 +6898,8 @@
     "origin": "Latin irrigare, from in- + rigare to water",
     "sentence": "irrigate a wound",
     "pron_mw": "ˈir-ə-ˌgāt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/irrigation-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/406_irrigation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 407,
@@ -6932,8 +6932,8 @@
     "origin": "origin unknown",
     "sentence": "jam a hat on",
     "pron_mw": "ˈjam",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/408_jammer.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 409,
@@ -6949,8 +6949,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/409_jankers.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 410,
@@ -6966,8 +6966,8 @@
     "origin": "from earlier jitter to be nervous, of unknown origin",
     "sentence": "",
     "pron_mw": "ˈjit-ər-ˌbəg",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/410_jitterbug.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 411,
@@ -7000,8 +7000,8 @@
     "origin": "imitative",
     "sentence": "",
     "pron_mw": "kə-ˈzü",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/kazoo-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/412_kazoo.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 413,
@@ -7034,8 +7034,8 @@
     "origin": "Old Norse kenna to perceive",
     "sentence": "",
     "pron_mw": "ˈken",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/kenning-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/414_kenning.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 415,
@@ -7085,8 +7085,8 @@
     "origin": "",
     "sentence": "_____ reactions",
     "pron_mw": "ˈnē-ˌjərk",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/417_knee_jerk.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 418,
@@ -7119,8 +7119,8 @@
     "origin": "Old English cnoll",
     "sentence": "",
     "pron_mw": "ˈnōl",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/419_knoll.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 420,
@@ -7136,8 +7136,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/420_labradoodle.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 421,
@@ -7204,8 +7204,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/424_lay_ups.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 425,
@@ -7238,8 +7238,8 @@
     "origin": "",
     "sentence": "legitimate children",
     "pron_mw": "li-ˈjit-ə-mət",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/426_legitimately.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 427,
@@ -7323,8 +7323,8 @@
     "origin": "Old English gelīclic fitting, from gelīc like, and Old Norse glīkligr, from glīkr like",
     "sentence": "the stronger team is likely to win",
     "pron_mw": "ˈlī-klē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/431_likelier.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 432,
@@ -7340,8 +7340,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "-ˌlīt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/limelight-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/432_limelight.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 433,
@@ -7408,8 +7408,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/436_lobbyist.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 437,
@@ -7459,8 +7459,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/439_lolloped.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 440,
@@ -7493,8 +7493,8 @@
     "origin": "",
     "sentence": "a _____ habit",
     "pron_mw": "ˈmad-ning",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/441_maddening.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 442,
@@ -7544,8 +7544,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈmād-n-ˌhaər-",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/444_maidenhair.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 445,
@@ -7629,8 +7629,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/449_manifests.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 450,
@@ -7731,8 +7731,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈmär-shən",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/455_martian.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 456,
@@ -7799,8 +7799,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈmezh-rə-bəl",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/459_measurable.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 460,
@@ -7935,8 +7935,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/467_mesoamerican.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 468,
@@ -7969,8 +7969,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈmish-i-gən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/469_michigander.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 470,
@@ -8088,8 +8088,8 @@
     "origin": "Latin, from missilis capable of being thrown, from mittere to let go, send",
     "sentence": "The Rhodians, who used leaden bullets, were able to project their _____ twice as far as the Persian slingers, who used large stones.",
     "pron_mw": "ˈmis-əl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/missile-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/476_missile.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 477,
@@ -8139,8 +8139,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈmōd-l",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/479_modality.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 480,
@@ -8241,8 +8241,8 @@
     "origin": "French, from monter to mount",
     "sentence": "",
     "pron_mw": "män-ˈtäzh",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/montage-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/485_montage.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 486,
@@ -8275,8 +8275,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈməm-i-ˌfī",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/487_mummified.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 488,
@@ -8309,8 +8309,8 @@
     "origin": "",
     "sentence": "considered it in their _____",
     "pron_mw": "ˈmyü-zing",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/489_musings.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 490,
@@ -8360,8 +8360,8 @@
     "origin": "",
     "sentence": "He ignored the _____ and succeeded with his idea.",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/492_naysayers.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 493,
@@ -8394,8 +8394,8 @@
     "origin": "",
     "sentence": "A racer will often nerf another as a psychological tactic.",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/494_nerfing.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 495,
@@ -8411,8 +8411,8 @@
     "origin": "",
     "sentence": "a nervy salesperson",
     "pron_mw": "ˈnər-vē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/495_nervily.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 496,
@@ -8462,8 +8462,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˌnäm-ə-ˈnē",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/498_nominee.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 499,
@@ -8530,8 +8530,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈnäv-əl-tē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/502_novelties.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 503,
@@ -8547,8 +8547,8 @@
     "origin": "derived from nose",
     "sentence": "the nozzle of a bellows",
     "pron_mw": "ˈnäz-əl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/503_nozzles.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 504,
@@ -8564,8 +8564,8 @@
     "origin": "origin unknown",
     "sentence": "a gold nugget",
     "pron_mw": "ˈnəg-ət",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/504_nuggets.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 505,
@@ -8700,8 +8700,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/512_ontology.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 513,
@@ -8802,8 +8802,8 @@
     "origin": "Middle English, literally, opening, from Medieval French, derived from Latin apertura aperture",
     "sentence": "made _____ for peace",
     "pron_mw": "ˈō-vər-ˌchu̇r",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/518_overtures.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 519,
@@ -8921,8 +8921,8 @@
     "origin": "French, alteration of parcours course, route",
     "sentence": "",
     "pron_mw": "pär-ˈku̇r",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/parkour-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/525_parkour.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 526,
@@ -8938,8 +8938,8 @@
     "origin": "",
     "sentence": "nasal _____",
     "pron_mw": "ˈpas-ij",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/passage-1-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/526_passage.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 527,
@@ -8989,8 +8989,8 @@
     "origin": "Middle English pacche",
     "sentence": "a patch of oats",
     "pron_mw": "ˈpach",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/patches-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/529_patches.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 530,
@@ -9006,8 +9006,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈpath-ə-jən",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/530_pathogen.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 531,
@@ -9091,8 +9091,8 @@
     "origin": "Latin paeninsula, from paene almost + insula island",
     "sentence": "",
     "pron_mw": "pə-ˈnin-sə-lə",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/535_peninsular.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 536,
@@ -9125,8 +9125,8 @@
     "origin": "Latin pervadere (past participle pervasus) to go through, pervade, from per- through + vadere to go",
     "sentence": "The medication had a _____ effect on the patient's health.",
     "pron_mw": "pər-ˈvād",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/pervasive-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/537_pervasive.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 538,
@@ -9176,8 +9176,8 @@
     "origin": "",
     "sentence": "_____ abuse",
     "pron_mw": "ˈfiz-i-kəl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/physical-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/540_physical.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 541,
@@ -9193,8 +9193,8 @@
     "origin": "Medieval French piler, from Medieval Latin pilare, from Latin pila pillar",
     "sentence": "a _____ of society",
     "pron_mw": "ˈpil-ər",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/pillar-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/541_pillar.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 542,
@@ -9278,8 +9278,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈpō-lə-ˌrīz",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/546_polarized.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 547,
@@ -9295,8 +9295,8 @@
     "origin": "Middle French, from portraire to portray",
     "sentence": "",
     "pron_mw": "ˈpōr-trət",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/portrait-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/547_portrait.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 548,
@@ -9346,8 +9346,8 @@
     "origin": "Medieval French precher, from Late Latin praedicare, from Latin, to proclaim publicly, from prae- pre- + dicare to proclaim",
     "sentence": "preach the gospel",
     "pron_mw": "ˈprēch",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/550_preacher.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 551,
@@ -9720,8 +9720,8 @@
     "origin": "Middle French puisné younger, from puis afterward + né born",
     "sentence": "",
     "pron_mw": "ˈpyü-nē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/572_puniness.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 573,
@@ -9737,8 +9737,8 @@
     "origin": "probably from Late Latin puritas purity",
     "sentence": "",
     "pron_mw": "ˈpyu̇r-ət-n",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/573_puritan.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 574,
@@ -9771,8 +9771,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/575_quantify.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 576,
@@ -9822,8 +9822,8 @@
     "origin": "origin unknown",
     "sentence": "some _____ of fate threw us together",
     "pron_mw": "ˈkwərk",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/quirky-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/578_quirky.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 579,
@@ -9873,8 +9873,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/ragwort-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/581_ragwort.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 582,
@@ -9907,8 +9907,8 @@
     "origin": "perhaps from Middle English romblen, from romen to roam",
     "sentence": "",
     "pron_mw": "ˈram-bəl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/583_rambling.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 584,
@@ -9924,8 +9924,8 @@
     "origin": "Latin rapidus seizing, sweeping, rapid, from rapere to seize, sweep away",
     "sentence": "She packed her case _____ and hurried out.",
     "pron_mw": "ˈrap-əd",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/rapidly-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/584_rapidly.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 585,
@@ -9992,8 +9992,8 @@
     "origin": "Latin recantare, from re- + cantare to sing",
     "sentence": "Convince me that I am wrong, and I will recant.",
     "pron_mw": "ri-ˈkant",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/588_recanted.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 589,
@@ -10026,8 +10026,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˌrek-ə-ˈlek-shən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/590_recollections.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 591,
@@ -10128,8 +10128,8 @@
     "origin": "",
     "sentence": "a _____ dialect",
     "pron_mw": "ˈrēj-nəl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/regional-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/596_regional.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 597,
@@ -10196,8 +10196,8 @@
     "origin": "Middle French remenant, from remenoir to remain, from Latin remanēre",
     "sentence": "the _____ of a great civilization",
     "pron_mw": "ˈrem-nənt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/600_remnants.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 601,
@@ -10247,8 +10247,8 @@
     "origin": "Latin renovare, from re- + novare to make new, from novus new",
     "sentence": "",
     "pron_mw": "ˈren-ə-ˌvāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/603_renovating.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 604,
@@ -10264,8 +10264,8 @@
     "origin": "Late Latin repatriare to go home again, from Latin re- + patria native country",
     "sentence": "repatriate prisoners of war",
     "pron_mw": "rē-ˈpā-trē-ˌāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/604_repatriation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 605,
@@ -10315,8 +10315,8 @@
     "origin": "Medieval French respit, from Medieval Latin respectus, from Latin, act of looking back",
     "sentence": "a _____ from toil",
     "pron_mw": "ˈres-pət",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/respite-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/607_respite.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 608,
@@ -10349,8 +10349,8 @@
     "origin": "Latin retortus, past participle of retorquēre to twist back, hurl back, retort, from re- + torquēre to twist",
     "sentence": "",
     "pron_mw": "ri-ˈtȯrt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/609_retorts.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 610,
@@ -10400,8 +10400,8 @@
     "origin": "Latin revulsio act of tearing away, from revellere to pluck away, from re- + vellere to pluck",
     "sentence": "",
     "pron_mw": "ri-ˈvəl-shən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/612_revulsive.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 613,
@@ -10502,8 +10502,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/618_rootage.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 619,
@@ -10621,8 +10621,8 @@
     "origin": "",
     "sentence": "They tried to scam her out of her savings.",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/625_scammed.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 626,
@@ -10638,8 +10638,8 @@
     "origin": "Late Latin scandalum stumbling block, offense, from Greek skandalon",
     "sentence": "brought _____ on the school",
     "pron_mw": "ˈskan-dl",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/626_scandal.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 627,
@@ -10689,8 +10689,8 @@
     "origin": "",
     "sentence": "a _____ film",
     "pron_mw": "ˈsī-ˈfī",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/sci-fi-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/629_sci_fi.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 630,
@@ -10723,8 +10723,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈskȯrn-fəl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/631_scornfully.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 632,
@@ -10774,8 +10774,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/634_screeno.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 635,
@@ -11012,8 +11012,8 @@
     "origin": "French, from Medieval French, from Latin servus slave, servant",
     "sentence": "",
     "pron_mw": "ˈsərf",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/648_serfdom.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 649,
@@ -11080,8 +11080,8 @@
     "origin": "Old English scēaf",
     "sentence": "a sheaf of papers",
     "pron_mw": "ˈshēf",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/652_sheaves.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 653,
@@ -11114,8 +11114,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈship-ing",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/shipping-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/654_shipping.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 655,
@@ -11165,8 +11165,8 @@
     "origin": "probably from Medieval French escumer, from escume foam, scum, of Germanic origin",
     "sentence": "",
     "pron_mw": "ˈskim",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/657_skimmed.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 658,
@@ -11250,8 +11250,8 @@
     "origin": "Middle English slory",
     "sentence": "",
     "pron_mw": "ˈslər-ē",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/662_slurry.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 663,
@@ -11301,8 +11301,8 @@
     "origin": "Middle English soden, from past participle of sethen to seethe",
     "sentence": "_____ features",
     "pron_mw": "ˈsäd-n",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/sodden-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/665_sodden.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 666,
@@ -11420,8 +11420,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/spackle-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/672_spackle.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 673,
@@ -11437,8 +11437,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/673_spangled.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 674,
@@ -11522,8 +11522,8 @@
     "origin": "",
     "sentence": "The tall tree _____ during the storm.",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/678_splintered.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 679,
@@ -11692,8 +11692,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/steampunk-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/688_steampunk.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 689,
@@ -11709,8 +11709,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈster-ē-ə-ˌtīp",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/689_stereotypical.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 690,
@@ -11879,8 +11879,8 @@
     "origin": "Middle English stibourne, stuborn",
     "sentence": "stubborn as a mule",
     "pron_mw": "ˈstəb-ərn",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/699_stubbornness.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 700,
@@ -11981,8 +11981,8 @@
     "origin": "Latin suffusus, past participle of suffundere to pour beneath, suffuse, from sub- + fundere to pour",
     "sentence": "The entire room was _____ with a golden light.",
     "pron_mw": "sə-ˈfyüz",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/705_suffused.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 706,
@@ -12015,8 +12015,8 @@
     "origin": "probably from obsolete sulke sluggish",
     "sentence": "",
     "pron_mw": "ˈsəl-kē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/707_sulkiness.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 708,
@@ -12032,8 +12032,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/708_sunseeker.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 709,
@@ -12066,8 +12066,8 @@
     "origin": "Medieval French sustenir, from Latin sustinēre to hold up, sustain, from sub-, sus- up + tenēre to hold",
     "sentence": "a book that will _____ your interest",
     "pron_mw": "sə-ˈstān",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/sustain-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/710_sustain.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 711,
@@ -12100,8 +12100,8 @@
     "origin": "",
     "sentence": "_____ summer days",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/712_sweltering.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 713,
@@ -12117,8 +12117,8 @@
     "origin": "back-formation from swindler, from German Schwindler giddy person, from schwindeln to be dizzy",
     "sentence": "",
     "pron_mw": "ˈswin-dl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/713_swindler.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 714,
@@ -12168,8 +12168,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈtakt-fəl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/716_tactfully.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 717,
@@ -12185,8 +12185,8 @@
     "origin": "Italian tariffa, from Arabic taʽrīf notification",
     "sentence": "",
     "pron_mw": "ˈtar-əf",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/717_tariff.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 718,
@@ -12253,8 +12253,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈtē-ˌnāj",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/721_teenagers.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 722,
@@ -12508,8 +12508,8 @@
     "origin": "origin unknown",
     "sentence": "That little trinket around her neck must have cost a bundle.",
     "pron_mw": "ˈtring-kət",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/736_trinkets.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 737,
@@ -12576,8 +12576,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˌtrəs-ˈtē",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/740_trustee.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 741,
@@ -12695,8 +12695,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/747_underwhelmed.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 748,
@@ -12712,8 +12712,8 @@
     "origin": "",
     "sentence": "After stumbling and landing on her face, the toddler picked herself up and continued _____.",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/748_unfazed.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 749,
@@ -12729,8 +12729,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/749_unheeded.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 750,
@@ -12746,8 +12746,8 @@
     "origin": "",
     "sentence": "_____ cultural patterns",
     "pron_mw": "ˌyü-nə-ˈvər-səl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/universal-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/750_universal.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 751,
@@ -12814,8 +12814,8 @@
     "origin": "Medieval French, from Latin urgens, present participle of urgēre to urge",
     "sentence": "urgent appeals",
     "pron_mw": "ˈər-jənt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/754_urgency.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 755,
@@ -12831,8 +12831,8 @@
     "origin": "",
     "sentence": "yearly _____ in crops",
     "pron_mw": "ˈver-ē-əns",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/755_variance.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 756,
@@ -12848,8 +12848,8 @@
     "origin": "Latin varius",
     "sentence": "_____ enterprises use metals",
     "pron_mw": "ˈver-ē-əs",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/various-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/756_various.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 757,
@@ -12916,8 +12916,8 @@
     "origin": "Medieval French virer to veer, throw with a twisting motion, derived from Latin vibrare to wave, propel suddenly",
     "sentence": "the economy _____ sharply downward",
     "pron_mw": "ˈviər",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/760_veered.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 761,
@@ -12950,8 +12950,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/762_vendors.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 763,
@@ -13052,8 +13052,8 @@
     "origin": "Latin violare",
     "sentence": "_____ the law",
     "pron_mw": "ˈvī-ə-ˌlāt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/violate-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/768_violate.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 769,
@@ -13069,8 +13069,8 @@
     "origin": "Medieval Latin virtualis efficacious, potential, from Latin virtus strength, virtue",
     "sentence": "a virtual dictator",
     "pron_mw": "ˈvərch-wəl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/virtually-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/769_virtually.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 770,
@@ -13103,8 +13103,8 @@
     "origin": "video + blog",
     "sentence": "",
     "pron_mw": "ˈvlȯg",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/771_vlogging.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 772,
@@ -13154,8 +13154,8 @@
     "origin": "Old English, dark, livid",
     "sentence": "a wan complexion",
     "pron_mw": "ˈwän",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/774_wanness.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 775,
@@ -13256,8 +13256,8 @@
     "origin": "Middle English wellen to boil, well, weld",
     "sentence": "welded together in friendship",
     "pron_mw": "ˈweld",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/780_welding.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 781,
@@ -13273,8 +13273,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/wept-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/781_wept.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 782,
@@ -13324,8 +13324,8 @@
     "origin": "",
     "sentence": "water puts out fire, _____ gasoline feeds it",
     "pron_mw": "hwer-ˈaz",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/whereas-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/784_whereas.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 785,
@@ -13375,8 +13375,8 @@
     "origin": "Old English wince",
     "sentence": "",
     "pron_mw": "ˈwinch",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/787_winches.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 788,
@@ -13392,8 +13392,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/788_windbaggery.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 789,
@@ -13409,8 +13409,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/789_wordmonger.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 790,
@@ -13460,8 +13460,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/792_yeanling.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 793,
@@ -13494,8 +13494,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/794_yoo_hoo.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 795,
@@ -13562,8 +13562,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/798_ablaut.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 799,
@@ -13579,8 +13579,8 @@
     "origin": "",
     "sentence": "abnegate outworn beliefs",
     "pron_mw": "ˈab-ni-ˌgāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/799_abnegation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 800,
@@ -13596,8 +13596,8 @@
     "origin": "Latin abradere to scrape off, from ab- + radere to scrape",
     "sentence": "",
     "pron_mw": "ə-ˈbrād",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/800_abrader.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 801,
@@ -13613,8 +13613,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/801_abrahamic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 802,
@@ -13715,8 +13715,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/807_abyssinian.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 808,
@@ -13732,8 +13732,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ə-ˈkād-ē-ən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/808_acadians.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 809,
@@ -13851,8 +13851,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/815_acral.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 816,
@@ -13902,8 +13902,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/818_adagietto.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 819,
@@ -13919,8 +13919,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/819_adiaphorism.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 820,
@@ -13936,8 +13936,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˌad-ə-ˈrän-ˌdak",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/820_adirondack.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 821,
@@ -13953,8 +13953,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/821_adjag.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 822,
@@ -13970,8 +13970,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/822_adjugate.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 823,
@@ -14021,8 +14021,8 @@
     "origin": "derived from Latin adulari to fawn on (of dogs), flatter",
     "sentence": "He was uncomfortable with the _____ from his fans.",
     "pron_mw": "ˈaj-ə-ˌlāt",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/adulation-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/825_adulation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 826,
@@ -14055,8 +14055,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/827_advocatory.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 828,
@@ -14072,8 +14072,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/828_aerophobia.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 829,
@@ -14089,8 +14089,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/829_affeer.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 830,
@@ -14140,8 +14140,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/832_affogato.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 833,
@@ -14174,8 +14174,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/834_agalma.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 835,
@@ -14191,8 +14191,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/835_agarita.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 836,
@@ -14242,8 +14242,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/838_agelicism.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 839,
@@ -14259,8 +14259,8 @@
     "origin": "French agrandiss-, stem of agrandir, from a- ad- + grandir to increase",
     "sentence": "",
     "pron_mw": "ə-ˈgran-ˌdīz",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/839_aggrandizement.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 840,
@@ -14276,8 +14276,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/840_agio.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 841,
@@ -14293,8 +14293,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/841_aglossal.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 842,
@@ -14310,8 +14310,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/842_agnail.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 843,
@@ -14327,8 +14327,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/843_agonistic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 844,
@@ -14378,8 +14378,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/846_agroecotype.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 847,
@@ -14395,8 +14395,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/847_aguaji.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 848,
@@ -14429,8 +14429,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/849_aioli.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 850,
@@ -14480,8 +14480,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/852_alembroth.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 853,
@@ -14514,8 +14514,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/854_alimentation.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 855,
@@ -14531,8 +14531,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈal-ər-jən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/855_allergenic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 856,
@@ -14565,8 +14565,8 @@
     "origin": "Medieval Latin allocare, from ad- + locare to place, from locus place",
     "sentence": "allocate funds among charities",
     "pron_mw": "ˈal-ə-ˌkāt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/857_allocable.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 858,
@@ -14582,8 +14582,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/858_allonym.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 859,
@@ -14599,8 +14599,8 @@
     "origin": "Late Latin alludere to play with",
     "sentence": "",
     "pron_mw": "ə-ˈlü-zhən",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/allusions-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/859_allusions.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 860,
@@ -14616,8 +14616,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ə-ˈlü-vē-əl",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/alluvial-au.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/860_alluvial.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 861,
@@ -14633,8 +14633,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/861_alpestrine.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 862,
@@ -14667,8 +14667,8 @@
     "origin": "Latin, from alveus cavity, hollow, from alvus belly",
     "sentence": "",
     "pron_mw": "al-ˈvē-ə-ləs",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/863_alveoli.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 864,
@@ -14684,8 +14684,8 @@
     "origin": "Alois Alzheimer, died 1915, German physician",
     "sentence": "",
     "pron_mw": "ˈälts-ˌhī-mərz-",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/864_alzheimer.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 865,
@@ -14718,8 +14718,8 @@
     "origin": "Latin, from Greek, literally, immortality, from ambrotos immortal",
     "sentence": "",
     "pron_mw": "am-ˈbrō-zhē-ə",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/866_ambrosial.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 867,
@@ -14735,8 +14735,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/867_amimia.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 868,
@@ -14769,8 +14769,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/869_amratian.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 870,
@@ -14786,8 +14786,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/amygdala-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/870_amygdala.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 871,
@@ -14803,8 +14803,8 @@
     "origin": "ana- + -bolism (as in metabolism)",
     "sentence": "",
     "pron_mw": "ə-ˈnab-ə-ˌliz-əm",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/871_anabolic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 872,
@@ -14837,8 +14837,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/873_anacreontic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 874,
@@ -14854,8 +14854,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/874_anaglyphy.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 875,
@@ -14871,8 +14871,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/875_analects.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 876,
@@ -14888,8 +14888,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/876_anaplasma.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 877,
@@ -14922,8 +14922,8 @@
     "origin": "derived from Greek anatemnein to dissect, from ana- + temnein to cut",
     "sentence": "",
     "pron_mw": "ə-ˈnat-ə-mē",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/878_anatomical.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 879,
@@ -14973,8 +14973,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/881_ancistroid.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 882,
@@ -14990,8 +14990,8 @@
     "origin": "Medieval French aundyre, andier",
     "sentence": "",
     "pron_mw": "ˈan-ˌdīrn",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/882_andirons.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 883,
@@ -15041,8 +15041,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/885_anicca.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 886,
@@ -15058,8 +15058,8 @@
     "origin": "Greek, from anienai to go up, from ana- + ienai to go",
     "sentence": "",
     "pron_mw": "ˈan-ˌī-ən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/886_anionic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 887,
@@ -15092,8 +15092,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/888_anito.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 889,
@@ -15262,8 +15262,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/898_anserine.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 899,
@@ -15364,8 +15364,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/904_antiresorptive.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 905,
@@ -15415,8 +15415,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/907_aporia.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 908,
@@ -15483,8 +15483,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/911_apotropaic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 912,
@@ -15517,8 +15517,8 @@
     "origin": "Latin approbare to approve",
     "sentence": "",
     "pron_mw": "ˌap-rə-ˈbā-shən",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/913_approbatory.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 914,
@@ -15551,8 +15551,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/915_aquiclude.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 916,
@@ -15653,8 +15653,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/921_arietta.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 922,
@@ -15670,8 +15670,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "ˈär-mə-mənt",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/922_armaments.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 923,
@@ -15755,8 +15755,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/927_arrearage.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 928,
@@ -15772,8 +15772,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/928_arrieros.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 929,
@@ -15806,8 +15806,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/930_art_brut.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 931,
@@ -15840,8 +15840,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/932_asado.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 933,
@@ -15908,8 +15908,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/936_asiago.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 937,
@@ -15925,8 +15925,8 @@
     "origin": "French, literally, asp",
     "sentence": "",
     "pron_mw": "ˈas-pik",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/937_aspic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 938,
@@ -15942,8 +15942,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/938_aspish.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 939,
@@ -15959,8 +15959,8 @@
     "origin": "Medieval French assaillir, derived from Latin assilire to leap upon, from ad- + salire to leap",
     "sentence": "",
     "pron_mw": "ə-ˈsāl",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/939_assailant.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 940,
@@ -16010,8 +16010,8 @@
     "origin": "Medieval Latin asma, from Greek asthma",
     "sentence": "",
     "pron_mw": "ˈaz-mə",
-    "audio_url": "",
-    "audio_source": "ROOT_MISMATCH"
+    "audio_url": "./audio/942_asthmatic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 943,
@@ -16078,8 +16078,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/astrobleme-uk.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/946_astrobleme.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 947,
@@ -16095,8 +16095,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/947_astur.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 948,
@@ -16112,8 +16112,8 @@
     "origin": "French atavisme, from Latin atavus ancestor",
     "sentence": "",
     "pron_mw": "ˈat-ə-ˌviz-əm",
-    "audio_url": "https://api.dictionaryapi.dev/media/pronunciations/en/atavistic-us.mp3",
-    "audio_source": "FREE_DICT"
+    "audio_url": "./audio/948_atavistic.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 949,
@@ -16129,8 +16129,8 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/949_aten.mp3",
+    "audio_source": "GCLOUD_TTS"
   },
   {
     "id": 950,
@@ -16146,7 +16146,7 @@
     "origin": "",
     "sentence": "",
     "pron_mw": "",
-    "audio_url": "",
-    "audio_source": "TTS_CHECK"
+    "audio_url": "./audio/950_atman.mp3",
+    "audio_source": "GCLOUD_TTS"
   }
 ]

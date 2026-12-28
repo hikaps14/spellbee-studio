@@ -599,7 +599,7 @@
 
     function isSafeHumanAudio(rec) {
       if (!rec || !rec.audio_url) return false;
-      if (rec.audio_source !== "MW" && rec.audio_source !== "FREE_DICT") return false;
+      if (!["MW", "FREE_DICT", "GCLOUD_TTS"].includes(rec.audio_source)) return false;
       return !(state.audioErrorWords || []).includes(rec.word.toLowerCase());
     }
 
@@ -1169,7 +1169,7 @@
     }
 
     function renderOralCard(rec) {
-      const hasAudio = Boolean(rec.audio_url && (rec.audio_source === "MW" || rec.audio_source === "FREE_DICT"));
+      const hasAudio = Boolean(rec.audio_url && ["MW", "FREE_DICT", "GCLOUD_TTS"].includes(rec.audio_source));
       document.getElementById("oralCounter").textContent = `${oralIndex + 1} / ${oralList.length}`;
       document.getElementById("oralIdPill").textContent = `#${rec.id}`;
       document.getElementById("oralSourcePill").textContent = (state.audioErrorWords || []).includes(rec.word.toLowerCase()) ? "AUDIO_ERROR" : (rec.audio_source || "—");
@@ -1240,6 +1240,7 @@
 
       const mw = words.filter(w => w.audio_source === "MW").length;
       const fd = words.filter(w => w.audio_source === "FREE_DICT").length;
+      const tts = words.filter(w => w.audio_source === "GCLOUD_TTS").length;
       const rm = words.filter(w => w.audio_source === "ROOT_MISMATCH").length;
       const tc = words.filter(w => w.audio_source === "TTS_CHECK").length;
 
@@ -1248,7 +1249,7 @@
       document.getElementById("pAccuracy").textContent = acc !== null ? `${acc}%` : "—";
       document.getElementById("pFocus").textContent = focusBucketWords().length;
       document.getElementById("audioBreakdownText").textContent =
-        `MW: ${mw}  •  FreeDict: ${fd}  •  Oral-only (ROOT_MISMATCH: ${rm}, TTS_CHECK: ${tc})`;
+        `MW: ${mw}  •  FreeDict: ${fd}  •  Neural2 TTS: ${tts}  •  Oral-only: ${rm + tc}`;
 
       const badge = document.getElementById("paceStatusBadge");
       const tipBox = document.getElementById("coachTipBox");
