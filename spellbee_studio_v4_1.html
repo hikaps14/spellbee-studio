@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SpellBee Studio v4.1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F7F5;
+      --surface: #FFFFFF;
+      --surface-soft: #F3F4F6;
+      --text: #18181B;
+      --muted: #6B7280;
+      --border: #E5E7EB;
+      --blue: #2563EB;
+      --blue-hover: #1D4ED8;
+      --blue-bg: #EFF6FF;
+      --green: #15803D;
+      --green-bg: #ECFDF3;
+      --amber: #B45309;
+      --amber-bg: #FFF8EB;
+      --red: #BE123C;
+      --red-bg: #FEF2F2;
+      --shadow: 0 10px 32px rgba(15, 23, 42, 0.05);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      font-family: "Lexend", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(37, 99, 235, 0.07), transparent 42%),
+        radial-gradient(circle at 88% 0%, rgba(245, 158, 11, 0.07), transparent 38%);
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px 16px 56px;
+    }
+
+    .app { width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 18px; }
+
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 2px; }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-dot {
+      width: 36px; height: 36px; border-radius: 11px;
+      background: linear-gradient(135deg, #2563EB, #3B82F6);
+      color: #fff; display: grid; place-items: center;
+      font-weight: 700; font-size: 17px; box-shadow: 0 6px 14px rgba(37, 99, 235, 0.24);
+    }
+    .brand h1 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
+    .brand span { display: block; font-size: 12px; color: var(--muted); }
+    .header-right { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+    nav.segmented { display: flex; background: #EAEAEF; padding: 4px; border-radius: 14px; gap: 2px; flex-wrap: wrap; }
+    nav.segmented button {
+      border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 13px; font-weight: 500;
+      padding: 7px 12px; border-radius: 10px; cursor: pointer; transition: all 0.16s ease;
+    }
+    nav.segmented button.active { background: var(--surface); color: var(--text); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow);
+    }
+
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .between { justify-content: space-between; }
+    .mt-8 { margin-top: 8px; } .mt-12 { margin-top: 12px; } .mt-16 { margin-top: 16px; } .mt-20 { margin-top: 20px; }
+    .hidden { display: none !important; }
+
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; background: var(--surface-soft); color: var(--muted);
+    }
+    .pill.blue { background: var(--blue-bg); color: var(--blue); }
+    .pill.green { background: var(--green-bg); color: var(--green); }
+    .pill.amber { background: var(--amber-bg); color: var(--amber); }
+    .pill.red { background: var(--red-bg); color: var(--red); }
+
+    .btn {
+      appearance: none; border: 0; border-radius: 13px; padding: 12px 18px;
+      font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: none;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      transition: transform 0.08s ease, background 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.38; cursor: not-allowed; }
+    .btn-primary { background: var(--blue); color: #fff; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.22); }
+    .btn-primary:hover:not(:disabled) { background: var(--blue-hover); }
+    .btn-secondary { background: var(--surface-soft); color: var(--text); }
+    .btn-secondary:hover:not(:disabled) { background: #E5E7EB; }
+    .btn-success { background: var(--green-bg); color: var(--green); }
+    .btn-amber { background: var(--amber-bg); color: var(--amber); }
+    .btn-danger { background: var(--red-bg); color: var(--red); }
+    .btn-sm { padding: 7px 12px; font-size: 12.5px; border-radius: 10px; font-weight: 500; }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 12px; }
+    .kpi { background: var(--surface-soft); border-radius: 16px; padding: 14px 16px; border: 1px solid rgba(0,0,0,0.03); }
+    .kpi.tint-blue { background: var(--blue-bg); }
+    .kpi.tint-green { background: var(--green-bg); }
+    .kpi.tint-amber { background: var(--amber-bg); }
+    .kpi .label { font-size: 12px; color: var(--muted); }
+    .kpi .value { font-size: 24px; font-weight: 700; margin-top: 4px; letter-spacing: -0.02em; }
+    .kpi.tint-blue .value { color: var(--blue); }
+    .kpi.tint-green .value { color: var(--green); }
+    .kpi.tint-amber .value { color: var(--amber); }
+
+    .progress-track { width: 100%; height: 9px; background: #EAECEF; border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, #2563EB, #10B981); border-radius: 999px; transition: width 0.3s ease; }
+
+    .controls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
+    label.field { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 500; color: var(--muted); }
+    input[type="date"], input[type="number"], select {
+      font: inherit; font-size: 14px; color: var(--text);
+      padding: 9px 11px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface);
+    }
+
+    .toggle-chip {
+      display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px;
+      border-radius: 11px; background: var(--surface-soft); font-size: 12px; font-weight: 500; cursor: pointer;
+    }
+
+    .tier-checks { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tier-checks label {
+      display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px;
+      border-radius: 12px; background: var(--surface-soft); font-size: 13px; font-weight: 500; cursor: pointer;
+    }
+
+    /* Binder Sets */
+    .bee-heading {
+      font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); margin: 18px 0 8px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .set-card {
+      border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px;
+      background: #FAFAFC; display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px;
+    }
+    .set-card.done { background: var(--green-bg); border-color: #BBF7D0; }
+    .set-check { display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 600; font-size: 14.5px; }
+    .set-check input { width: 18px; height: 18px; accent-color: var(--green); cursor: pointer; }
+
+    /* Paper-Style Reader List */
+    .reader-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 12px 10px; border-bottom: 1px solid var(--border);
+    }
+    .reader-row:last-child { border-bottom: 0; }
+    .reader-word { font-size: 17px; font-weight: 700; }
+    .reader-meta { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+    /* Quiz Stage */
+    .audio-stage { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 20px 0 10px; gap: 12px; }
+    .play-circle {
+      width: 82px; height: 82px; border-radius: 50%; border: 0;
+      background: linear-gradient(135deg, #2563EB, #3B82F6);
+      color: #fff; font-size: 30px; cursor: pointer; display: grid; place-items: center;
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28); transition: transform 0.1s ease;
+    }
+    .play-circle:active { transform: scale(0.94); }
+
+    .spell-input {
+      width: 100%; font: inherit; font-size: 22px; font-weight: 600;
+      text-align: center; letter-spacing: 0.04em; padding: 16px 18px; border-radius: 16px;
+      border: 2px solid var(--border); background: #FAFAFA; color: var(--text); outline: none;
+    }
+    .spell-input:focus { border-color: var(--blue); background: var(--surface); }
+
+    .clue-box { background: var(--surface-soft); border-radius: 16px; padding: 14px 16px; font-size: 14px; line-height: 1.5; color: var(--text); }
+    .clue-box.amber { background: var(--amber-bg); color: var(--amber); }
+    .clue-box.green { background: var(--green-bg); color: var(--green); }
+    .clue-box strong { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 3px; }
+    .clue-box.amber strong { color: var(--amber); }
+    .clue-box.green strong { color: var(--green); }
+
+    .feedback-banner { border-radius: 18px; padding: 18px; text-align: center; }
+    .feedback-banner.correct { background: var(--green-bg); color: var(--green); }
+    .feedback-banner.wrong { background: var(--red-bg); color: var(--red); }
+
+    .diff-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
+    .char-box {
+      min-width: 32px; height: 40px; padding: 0 6px; border-radius: 10px;
+      display: grid; place-items: center; font-size: 20px; font-weight: 700;
+      background: #fff; border: 1.5px solid var(--border); color: var(--text);
+    }
+    .char-box.ok { border-color: #22C55E; color: var(--green); background: #F0FDF4; }
+    .char-box.bad { border-color: #F43F5E; color: var(--red); background: #FFF1F2; text-decoration: line-through; }
+    .char-box.miss { border-color: #F59E0B; color: var(--amber); background: #FFFBEB; }
+
+    .oral-word { font-size: 36px; font-weight: 700; letter-spacing: -0.02em; text-align: center; margin: 10px 0 4px; }
+    .oral-pron { text-align: center; color: var(--muted); font-size: 16px; margin-bottom: 12px; }
+    .oral-toast { text-align: center; font-size: 13px; font-weight: 600; min-height: 20px; margin-top: 8px; }
+
+    .file-drop {
+      border: 1.5px dashed #CBD5E1; border-radius: 16px; padding: 14px 16px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: #FAFAFC;
+    }
+    .empty-state { text-align: center; padding: 28px 12px; color: var(--muted); }
+
+    @media (max-width: 560px) {
+      .card { padding: 18px; border-radius: 18px; }
+      .oral-word { font-size: 30px; }
+      nav.segmented button { padding: 7px 9px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <div class="brand-dot">B</div>
+        <div>
+          <h1>SpellBee Studio</h1>
+          <span id="dataSourceBadge">Demo Pack (7 verified • 3 oral)</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="pill green" id="lifetimePill" title="Total correct answers across all sessions">All-Time: 0 ✓</span>
+        <nav class="segmented" aria-label="Views">
+          <button class="active" data-view="home">Home</button>
+          <button data-view="sets">Sets</button>
+          <button data-view="quiz">Solo</button>
+          <button data-view="oral">Oral</button>
+          <button data-view="parent">Parent</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- =================== 1. HOME =================== -->
+    <section id="view-home" class="card">
+      <div class="row between">
+        <div>
+          <h2 style="margin:0;font-size:24px;letter-spacing:-0.02em;">Ready for today's sprint?</h2>
+          <p id="motivationSub" style="margin:6px 0 0;color:var(--muted);font-size:14px;">Read & hear a Set → Solo test → Parent Oral check.</p>
+        </div>
+        <span class="pill amber" id="streakPill">Streak: 0</span>
+      </div>
+
+      <div class="mt-20">
+        <div class="row between" style="font-size:12px;color:var(--muted);margin-bottom:6px;">
+          <span id="journeyDoneLabel">0 mastered</span>
+          <span id="journeyLeftLabel">0 focus / retest</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="journeyBar" style="width:0%"></div>
+        </div>
+      </div>
+
+      <div class="kpi-grid mt-20">
+        <div class="kpi tint-blue"><div class="label">Unseen Left</div><div class="value" id="kpiUnseenLeft">0</div></div>
+        <div class="kpi tint-green"><div class="label">Daily Goal</div><div class="value" id="kpiDailyGoal">—</div></div>
+        <div class="kpi tint-amber"><div class="label">Focus / Retest</div><div class="value" id="kpiFocusQueue">0</div></div>
+        <div class="kpi"><div class="label">Sets Done</div><div class="value" id="kpiSetsDone">0</div></div>
+      </div>
+
+      <div class="row mt-20">
+        <button class="btn btn-primary" style="flex:1;min-width:160px;padding:14px 20px;" id="btnGoSets">Open Binder Sets</button>
+        <button class="btn btn-secondary" id="btnStartSprint">Quick Solo</button>
+        <button class="btn btn-amber" id="btnStartFocus">Focus / Retest</button>
+      </div>
+    </section>
+
+    <!-- =================== 2. SETS / DIGITAL BINDER =================== -->
+    <section id="view-sets" class="card hidden">
+      <div class="row between">
+        <div>
+          <h2 style="margin:0;font-size:20px;">Binder Sets by Bee</h2>
+          <p style="margin:4px 0 0;color:var(--muted);font-size:13px;">Check off completed Sets. Tap <b>Read & Hear</b> for 1 calm pass, then Solo or Oral test.</p>
+        </div>
+        <button class="btn btn-amber btn-sm" id="btnSetsOpenFocus">★ Focus Bucket (<span id="setsFocusCount">0</span>)</button>
+      </div>
+
+      <div class="row between mt-16" style="gap:8px;">
+        <div class="row" id="beeFilterPills" style="gap:6px;">
+          <button class="btn btn-secondary btn-sm" data-bee-filter="ALL">All</button>
+          <button class="btn btn-secondary btn-sm" data-bee-filter="ONE_BEE">ONE BEE</button>
+          <button class="btn btn-secondary btn-sm" data-bee-filter="TWO_BEE">TWO BEE</button>
+          <button class="btn btn-secondary btn-sm" data-bee-filter="THREE_BEE">THREE BEE</button>
+        </div>
+        <label class="toggle-chip">
+          <input type="checkbox" id="hideCompletedSets" /> Hide completed
+        </label>
+      </div>
+
+      <div id="setsContainer" class="mt-12"></div>
+    </section>
+
+    <!-- =================== 2B. PAPER-STYLE READER VIEW =================== -->
+    <section id="view-reader" class="card hidden">
+      <div class="row between">
+        <button class="btn btn-secondary btn-sm" id="btnReaderBack">← Back to Sets</button>
+        <span class="pill blue" id="readerTitlePill">Set 1</span>
+      </div>
+      <p style="margin:10px 0 6px;color:var(--muted);font-size:13px;">Read each spelling, listen once, and tap <b>★ Focus</b> on any word to add it to the Retest bucket.</p>
+      <div class="row mt-8" style="gap:8px;">
+        <button class="btn btn-primary btn-sm" id="btnReaderSolo">Solo Test This Set</button>
+        <button class="btn btn-secondary btn-sm" id="btnReaderOral">Oral Test This Set</button>
+      </div>
+      <div id="readerList" class="mt-16"></div>
+    </section>
+
+    <!-- =================== 3. SOLO TYPING QUIZ =================== -->
+    <section id="view-quiz" class="card hidden">
+      <div class="row between">
+        <span class="pill blue" id="quizCounter">Word 1 / 10</span>
+        <div class="row" style="gap:6px;">
+          <span class="pill" id="quizSetPill">—</span>
+          <button class="btn btn-secondary btn-sm" id="btnFlagWord">★ Focus</button>
+        </div>
+      </div>
+
+      <div class="progress-track mt-12">
+        <div class="progress-fill" id="quizProgress" style="width:0%"></div>
+      </div>
+
+      <div id="quizActiveArea">
+        <div class="audio-stage">
+          <button class="play-circle" id="btnPlayAudio" title="Play word">▶</button>
+          <div id="audioStatus" style="font-size:13px;color:var(--muted);">Tap ▶ to hear the word</div>
+        </div>
+
+        <div id="audioErrorBox" class="clue-box amber hidden mt-8" style="text-align:center;">
+          <strong>Audio Didn't Load</strong>
+          Skip safely—this word was added to your Oral / Focus queue so you're never asked to spell blind.
+        </div>
+
+        <div class="row mt-12" style="justify-content:center;gap:8px;">
+          <button class="btn btn-secondary btn-sm" id="btnRepeat">Repeat</button>
+          <button class="btn btn-secondary btn-sm" id="btnSlow">0.8× Slow</button>
+          <button class="btn btn-secondary btn-sm" id="btnClueDef">Definition</button>
+          <button class="btn btn-secondary btn-sm" id="btnClueOrigin">Origin</button>
+          <button class="btn btn-secondary btn-sm" id="btnClueSentence">Sentence</button>
+        </div>
+
+        <div id="clueDisplay" class="mt-12" style="display:flex;flex-direction:column;gap:8px;"></div>
+
+        <form id="quizForm" class="mt-20" autocomplete="off">
+          <input
+            type="text" id="spellInput" class="spell-input" placeholder="Type spelling here…"
+            autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="done"
+          />
+          <div class="row mt-12">
+            <button type="submit" class="btn btn-primary" style="flex:1;" id="btnSubmitWord">Check Spelling</button>
+            <button type="button" class="btn btn-secondary" id="btnSkipWord">Skip →</button>
+          </div>
+        </form>
+
+        <div id="feedbackArea" class="mt-16 hidden"></div>
+      </div>
+
+      <div id="quizDoneArea" class="empty-state hidden">
+        <h2 style="margin:0;color:var(--text);">Sprint complete!</h2>
+        <p id="sprintSummaryText" style="margin:8px 0 18px;"></p>
+        <div class="row" style="justify-content:center;">
+          <button class="btn btn-primary" id="btnNewSprint">Next Unseen Sprint</button>
+          <button class="btn btn-secondary" id="btnBackSets">Back to Sets</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== 4. ORAL / PARENT MODE =================== -->
+    <section id="view-oral" class="card hidden">
+      <div class="row between">
+        <div class="row" style="gap:6px;">
+          <button class="btn btn-secondary btn-sm" id="btnOralPrev">← Prev</button>
+          <span class="pill amber" id="oralCounter">1 / 10</span>
+          <button class="btn btn-secondary btn-sm" id="btnOralNext">Next →</button>
+        </div>
+        <label class="toggle-chip">
+          <input type="checkbox" id="oralUnseenOnly" /> Unseen only
+        </label>
+      </div>
+
+      <div class="row mt-12" style="gap:8px;">
+        <select id="oralSetSelect" style="flex:1;min-width:210px;"></select>
+      </div>
+
+      <div id="oralCardArea" class="mt-20">
+        <div class="row" style="justify-content:center;gap:6px;">
+          <span class="pill" id="oralIdPill">#1</span>
+          <span class="pill" id="oralSourcePill">—</span>
+          <span class="pill" id="oralPosPill">—</span>
+        </div>
+        <div class="oral-word" id="oralWord">—</div>
+        <div class="oral-pron" id="oralPron">—</div>
+
+        <div class="row mt-8" style="justify-content:center;gap:8px;">
+          <button class="btn btn-secondary btn-sm" id="btnOralPlay">▶ Play</button>
+          <button class="btn btn-secondary btn-sm" id="btnOralSlow">0.8× Slow</button>
+          <a class="btn btn-secondary btn-sm" id="btnOralGoogle" target="_blank" rel="noopener noreferrer">Hear on Google ↗</a>
+        </div>
+
+        <div class="clue-box mt-16" id="oralDefBox"><strong>Definition</strong><span></span></div>
+        <div class="clue-box mt-12" id="oralOriginBox"><strong>Origin</strong><span></span></div>
+        <div class="clue-box mt-12" id="oralSentenceBox"><strong>Sentence</strong><span></span></div>
+
+        <div class="row mt-20">
+          <button class="btn btn-danger" style="flex:1;" id="btnOralMissed">Missed / Needs Retest</button>
+          <button class="btn btn-success" style="flex:1;" id="btnOralGotIt">Got It ✓</button>
+        </div>
+        <div class="oral-toast" id="oralToast"></div>
+      </div>
+    </section>
+
+    <!-- =================== 5. PARENT DASHBOARD =================== -->
+    <section id="view-parent" class="card hidden">
+      <div class="row between">
+        <div>
+          <h2 style="margin:0;font-size:20px;">Parent Dashboard</h2>
+          <p style="margin:4px 0 0;color:var(--muted);font-size:13px;">Auto-saved locally after every word. Schema-ready with <code>kid_id</code>.</p>
+        </div>
+        <span class="pill blue" id="paceStatusBadge">Pace Check</span>
+      </div>
+
+      <div class="clue-box green mt-16" id="coachTipBox">
+        <strong>Coaching Insight</strong>
+        <span id="coachTipText">Start your first sprint to unlock pacing & focus insights.</span>
+      </div>
+
+      <div class="kpi-grid mt-16">
+        <div class="kpi tint-green"><div class="label">Mastered (2 days)</div><div class="value" id="pMastered">0</div></div>
+        <div class="kpi tint-blue"><div class="label">Unseen Left</div><div class="value" id="pUnseen">0</div></div>
+        <div class="kpi"><div class="label">Accuracy</div><div class="value" id="pAccuracy">—</div></div>
+        <div class="kpi tint-amber"><div class="label">Focus / Retest</div><div class="value" id="pFocus">0</div></div>
+      </div>
+
+      <div class="clue-box mt-16 hidden" id="topMissedBox">
+        <strong>Top Words in Focus / Retest Bucket</strong>
+        <span id="topMissedText"></span>
+      </div>
+
+      <div class="file-drop mt-20">
+        <div>
+          <div style="font-size:13px;font-weight:600;">Word Bank (<code>words.json</code>)</div>
+          <div style="font-size:12px;color:var(--muted);">Auto-loads on GitHub Pages, or load <code>03_data/words.json</code> manually.</div>
+        </div>
+        <label class="btn btn-secondary btn-sm" style="cursor:pointer;">
+          Choose File
+          <input type="file" id="fileInput" accept=".json,application/json" hidden />
+        </label>
+      </div>
+
+      <div class="controls-grid mt-20">
+        <label class="field">Target Bee Date
+          <input type="date" id="cfgTargetDate" />
+        </label>
+        <label class="field">Rest Days Left
+          <input type="number" id="cfgRestDays" min="0" max="10" />
+        </label>
+        <label class="field">Binder Set Size
+          <select id="cfgSetSize">
+            <option value="50">50 words (Hard / Review)</option>
+            <option value="100">100 words (Balanced)</option>
+            <option value="150">150 words (Fast Screen)</option>
+            <option value="200">200 words (Easy Sweep)</option>
+          </select>
+        </label>
+        <label class="field">Solo Sprint Size
+          <select id="cfgSprintSize">
+            <option value="10">10 words (Quick)</option>
+            <option value="15">15 words (Standard)</option>
+            <option value="20">20 words (Challenge)</option>
+          </select>
+        </label>
+        <label class="field">Solo Queue Mode
+          <select id="cfgSoloMode">
+            <option value="unseen">Unseen First (Zero repeats)</option>
+            <option value="review">Needs Review (Missed / 1d)</option>
+            <option value="all">Shuffle All Active</option>
+          </select>
+        </label>
+        <label class="field">Default Audio Speed
+          <select id="cfgDefaultSpeed">
+            <option value="1">1.0× Normal (Bee pace)</option>
+            <option value="0.8">0.8× Slow (Learning)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="tier-checks mt-12" id="tierChecks">
+        <label><input type="checkbox" value="ONE_BEE_CORE" checked /> ONE_BEE_CORE</label>
+        <label><input type="checkbox" value="TWO_BEE" checked /> TWO_BEE</label>
+        <label><input type="checkbox" value="THREE_BEE" checked /> THREE_BEE</label>
+        <label><input type="checkbox" value="ONE_BEE_EASY" /> ONE_BEE_EASY</label>
+      </div>
+
+      <div class="clue-box mt-16">
+        <strong>Audio Health</strong>
+        <span id="audioBreakdownText">—</span>
+      </div>
+
+      <div class="row mt-20">
+        <button class="btn btn-primary btn-sm" id="btnExportCsv">Export Log CSV</button>
+        <button class="btn btn-secondary btn-sm" id="btnExportBackup">Backup JSON</button>
+        <label class="btn btn-secondary btn-sm" style="cursor:pointer;">
+          Restore JSON
+          <input type="file" id="restoreInput" accept=".json,application/json" hidden />
+        </label>
+        <button class="btn btn-danger btn-sm" id="btnResetProgress">Reset Progress</button>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const DEMO_WORDS = [
+      { id: 1, word: "acclaim", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "verb", definition: "to welcome with applause or great praise", origin: "Latin acclamare", sentence: "a novel _____ by the critics", pron_mw: "ə-ˈklām", audio_url: "https://media.merriam-webster.com/audio/prons/en/us/mp3/a/acclai01.mp3", audio_source: "MW" },
+      { id: 2, word: "acquit", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "transitive verb", definition: "to set free or discharge completely from an accusation", origin: "Medieval French aquiter", sentence: "the court acquitted the prisoner", pron_mw: "ə-ˈkwit", audio_url: "https://media.merriam-webster.com/audio/prons/en/us/mp3/a/acquit01.mp3", audio_source: "MW" },
+      { id: 3, word: "accomplice", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "noun", definition: "one associated with another in wrongdoing", origin: "Late Latin complic-", sentence: "", pron_mw: "ə-ˈkäm-pləs", audio_url: "https://media.merriam-webster.com/audio/prons/en/us/mp3/a/accomp06.mp3", audio_source: "MW" },
+      { id: 4, word: "addle", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "verb", definition: "to make or become confused", origin: "Old English adela", sentence: "_____ eggs", pron_mw: "ˈad-l", audio_url: "https://api.dictionaryapi.dev/media/pronunciations/en/addle-us.mp3", audio_source: "FREE_DICT" },
+      { id: 5, word: "aboriginal", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "adjective", definition: "being the first or earliest known of its kind in a region", origin: "", sentence: "", pron_mw: "ˌab-ə-ˈrij-nəl", audio_url: "https://api.dictionaryapi.dev/media/pronunciations/en/aboriginal-uk.mp3", audio_source: "FREE_DICT" },
+      { id: 6, word: "adjudicate", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "transitive verb", definition: "to settle judicially", origin: "Latin adjudicare", sentence: "_____ a claim", pron_mw: "ə-ˈjüd-i-ˌkāt", audio_url: "https://media.merriam-webster.com/audio/prons/en/us/mp3/a/adjudi01.mp3", audio_source: "MW" },
+      { id: 7, word: "altercation", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "noun", definition: "a noisy or angry dispute", origin: "Latin altercari", sentence: "", pron_mw: "ˌȯl-tər-ˈkā-shən", audio_url: "https://media.merriam-webster.com/audio/prons/en/us/mp3/a/alterc02.mp3", audio_source: "MW" },
+      { id: 8, word: "agitation", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "noun", definition: "the state of being shaken or upset", origin: "Latin agitare", sentence: "water showing _____ from wind", pron_mw: "ˌaj-ə-ˈtā-shən", audio_url: "", audio_source: "ROOT_MISMATCH" },
+      { id: 9, word: "abolitionists", alt_spellings: "", tier: "ONE_BEE", bucket: "ONE_BEE_CORE", pos: "noun", definition: "people in favor of ending slavery", origin: "", sentence: "", pron_mw: "-ˈlish-nəst", audio_url: "", audio_source: "TTS_CHECK" },
+      { id: 10, word: "aswoon", alt_spellings: "", tier: "TWO_BEE", bucket: "TWO_BEE", pos: "adjective", definition: "", origin: "", sentence: "", pron_mw: "", audio_url: "", audio_source: "TTS_CHECK" }
+    ];
+
+    const STORAGE_KEY = "spellbee_studio_v4";
+    const defaultState = {
+      kid_id: "kid_1",
+      config: {
+        targetDate: "2027-01-14",
+        restDays: 3,
+        setSize: 150,
+        sprintSize: 10,
+        soloMode: "unseen",
+        defaultSpeed: 1,
+        oralSelectedSet: "focus",
+        oralUnseenOnly: false,
+        setsBeeFilter: "ALL",
+        setsHideCompleted: false,
+        buckets: ["ONE_BEE_CORE", "TWO_BEE", "THREE_BEE"]
+      },
+      completedSets: {}, // setKey -> true
+      progress: {},      // wordLower -> { correctDays: [], misses: 0, flagged: false, retired: false }
+      logs: [],
+      streak: 0,
+      lifetimeCorrect: 0,
+      audioErrorWords: []
+    };
+
+    let state = loadState();
+    let words = [...DEMO_WORDS];
+    let activeReaderSet = null;
+    let quizQueue = [];
+    let quizIndex = 0;
+    let quizChecked = false;
+    let quizScore = 0;
+    let audioFailed = false;
+    let currentAudio = null;
+    let oralList = [];
+    let oralIndex = 0;
+    let oralBusy = false;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(defaultState);
+        const parsed = JSON.parse(raw);
+        return {
+          ...structuredClone(defaultState),
+          ...parsed,
+          completedSets: parsed.completedSets || {},
+          config: { ...defaultState.config, ...(parsed.config || {}) }
+        };
+      } catch { return structuredClone(defaultState); }
+    }
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateLifetimePill();
+    }
+
+    function updateLifetimePill() {
+      const total = state.lifetimeCorrect ?? state.logs.filter(l => l.correct).length;
+      document.getElementById("lifetimePill").textContent = `All-Time: ${total} ✓`;
+    }
+
+    function todayISO() { return new Date().toISOString().slice(0, 10); }
+    function sortedWords() { return [...words].sort((a, b) => (a.id || 0) - (b.id || 0)); }
+
+    function isSeen(rec) {
+      const p = state.progress[rec.word.toLowerCase()];
+      return Boolean(p && ((p.correctDays && p.correctDays.length > 0) || p.misses > 0));
+    }
+
+    function isFocusWord(rec) {
+      const p = state.progress[rec.word.toLowerCase()];
+      return Boolean(p && !p.retired && (p.misses > 0 || p.flagged));
+    }
+
+    function isSafeHumanAudio(rec) {
+      if (!rec || !rec.audio_url) return false;
+      if (rec.audio_source !== "MW" && rec.audio_source !== "FREE_DICT") return false;
+      return !(state.audioErrorWords || []).includes(rec.word.toLowerCase());
+    }
+
+    function maskTargetWord(text, word) {
+      if (!text || !word) return text || "";
+      const w = word.trim();
+      const esc = w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      let out = text.replace(new RegExp(`\\b${esc}(?:s|es|ed|ing|er|ly)?\\b`, "gi"), "_____");
+      const last = w[w.length - 1];
+      if (w.length >= 4 && /[bcdfghjklmnpqrstvwxz]/i.test(last)) {
+        out = out.replace(new RegExp(`\\b${esc}${last}(?:ed|ing|er|est)\\b`, "gi"), "_____");
+      }
+      if (w.length >= 5 && /[ey]/i.test(last)) {
+        const stem = w.slice(0, -1).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        out = out.replace(new RegExp(`\\b${stem}(?:ies|ied|ing|ed|er|es|s)\\b`, "gi"), "_____");
+      }
+      return out;
+    }
+
+    // Group binder sets by Bee (ONE_BEE, TWO_BEE, THREE_BEE)
+    function buildSetsByBee() {
+      const size = Math.max(10, state.config.setSize || 150);
+      const bees = ["ONE_BEE", "TWO_BEE", "THREE_BEE"];
+      const allSets = [];
+      bees.forEach(bee => {
+        const list = sortedWords().filter(w => (w.tier || "").toUpperCase() === bee);
+        let idx = 1;
+        for (let i = 0; i < list.length; i += size) {
+          const slice = list.slice(i, i + size);
+          allSets.push({
+            key: `${bee}_set_${idx}`,
+            bee,
+            label: `${bee.replace("_", " ")} · Set ${idx}`,
+            startId: slice[0].id || i + 1,
+            endId: slice[slice.length - 1].id || i + slice.length,
+            words: slice
+          });
+          idx++;
+        }
+      });
+      return allSets;
+    }
+
+    function activePool() { return sortedWords().filter(w => state.config.buckets.includes(w.bucket || w.tier)); }
+    function soloPool() { return activePool().filter(isSafeHumanAudio); }
+    function oralFlaggedPool() { return sortedWords().filter(w => !isSafeHumanAudio(w)); }
+    function focusBucketWords() { return sortedWords().filter(isFocusWord); }
+
+    function masteredCount(pool) {
+      return pool.filter(w => {
+        const p = state.progress[w.word.toLowerCase()];
+        return p && p.correctDays && p.correctDays.length >= 2;
+      }).length;
+    }
+
+    function calcActiveDays() {
+      const target = new Date(state.config.targetDate + "T00:00:00");
+      const now = new Date(); now.setHours(0, 0, 0, 0);
+      const rawDays = Math.max(1, Math.ceil((target - now) / 86400000));
+      return Math.max(1, rawDays - state.config.restDays);
+    }
+
+    function toggleFocusWord(word) {
+      const key = word.toLowerCase();
+      state.progress[key] = state.progress[key] || { correctDays: [], misses: 0, flagged: false, retired: false };
+      state.progress[key].flagged = !state.progress[key].flagged;
+      if (state.progress[key].flagged) state.progress[key].retired = false;
+      saveState();
+      return state.progress[key].flagged;
+    }
+
+    // Navigation
+    const viewButtons = document.querySelectorAll("nav.segmented button");
+    function showView(name) {
+      stopAudio();
+      ["home", "sets", "reader", "quiz", "oral", "parent"].forEach(v => {
+        document.getElementById(`view-${v}`).classList.toggle("hidden", v !== name);
+      });
+      const navMatch = name === "reader" ? "sets" : name;
+      viewButtons.forEach(b => b.classList.toggle("active", b.dataset.view === navMatch));
+      if (name === "home") renderHome();
+      if (name === "sets") renderSets();
+      if (name === "oral") renderOral();
+      if (name === "parent") renderParent();
+    }
+    viewButtons.forEach(btn => btn.addEventListener("click", () => showView(btn.dataset.view)));
+
+    async function tryAutoLoadWords() {
+      try {
+        const res = await fetch("./words.json", { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data) && data.length > 0) {
+          words = data;
+          document.getElementById("dataSourceBadge").textContent = `words.json (${words.length} words)`;
+          renderHome();
+        }
+      } catch {}
+    }
+
+    document.getElementById("fileInput").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0]; if (!file) return;
+      try {
+        const parsed = JSON.parse(await file.text());
+        if (!Array.isArray(parsed) || !parsed.length) throw new Error("Invalid");
+        words = parsed;
+        document.getElementById("dataSourceBadge").textContent = `${file.name} (${words.length} words)`;
+        renderHome(); renderParent();
+      } catch { alert("Could not read that JSON file. Please pick your 03_data/words.json file."); }
+    });
+
+    function syncConfigUI() {
+      document.getElementById("cfgTargetDate").value = state.config.targetDate;
+      document.getElementById("cfgRestDays").value = state.config.restDays;
+      document.getElementById("cfgSetSize").value = String(state.config.setSize || 150);
+      document.getElementById("cfgSprintSize").value = String(state.config.sprintSize);
+      document.getElementById("cfgSoloMode").value = state.config.soloMode || "unseen";
+      document.getElementById("cfgDefaultSpeed").value = String(state.config.defaultSpeed ?? 1);
+      document.getElementById("oralUnseenOnly").checked = Boolean(state.config.oralUnseenOnly);
+      document.getElementById("hideCompletedSets").checked = Boolean(state.config.setsHideCompleted);
+      document.querySelectorAll("#tierChecks input[type='checkbox']").forEach(cb => {
+        cb.checked = state.config.buckets.includes(cb.value);
+      });
+    }
+
+    ["cfgTargetDate", "cfgRestDays", "cfgSetSize", "cfgSprintSize", "cfgSoloMode", "cfgDefaultSpeed"].forEach(id => {
+      document.getElementById(id).addEventListener("change", () => {
+        state.config.targetDate = document.getElementById("cfgTargetDate").value || "2027-01-14";
+        state.config.restDays = Math.max(0, parseInt(document.getElementById("cfgRestDays").value || "0", 10));
+        state.config.setSize = parseInt(document.getElementById("cfgSetSize").value || "150", 10);
+        state.config.sprintSize = parseInt(document.getElementById("cfgSprintSize").value || "10", 10);
+        state.config.soloMode = document.getElementById("cfgSoloMode").value || "unseen";
+        state.config.defaultSpeed = parseFloat(document.getElementById("cfgDefaultSpeed").value || "1");
+        saveState(); renderHome();
+      });
+    });
+
+    document.querySelectorAll("#tierChecks input[type='checkbox']").forEach(cb => {
+      cb.addEventListener("change", () => {
+        state.config.buckets = Array.from(document.querySelectorAll("#tierChecks input:checked")).map(el => el.value);
+        saveState(); renderHome();
+      });
+    });
+
+    function renderHome() {
+      updateLifetimePill();
+      const sPool = soloPool();
+      const done = masteredCount(sPool);
+      const unseen = sPool.filter(w => !isSeen(w)).length;
+      const pct = sPool.length ? Math.round((done / sPool.length) * 100) : 0;
+      const activeDays = calcActiveDays();
+      const dailyGoal = unseen ? Math.ceil(unseen / activeDays) : 0;
+      const sets = buildSetsByBee();
+      const setsDone = sets.filter(s => state.completedSets[s.key]).length;
+      const focusCount = focusBucketWords().length;
+
+      document.getElementById("journeyDoneLabel").textContent = `${done} mastered (${pct}%)`;
+      document.getElementById("journeyLeftLabel").textContent = `${focusCount} in Focus / Retest`;
+      document.getElementById("journeyBar").style.width = `${pct}%`;
+
+      document.getElementById("kpiUnseenLeft").textContent = unseen;
+      document.getElementById("kpiDailyGoal").textContent = dailyGoal ? `${dailyGoal}/day` : "Done!";
+      document.getElementById("kpiFocusQueue").textContent = focusCount;
+      document.getElementById("kpiSetsDone").textContent = `${setsDone}/${sets.length}`;
+      document.getElementById("streakPill").textContent = `Streak: ${state.streak}`;
+    }
+
+    document.getElementById("btnGoSets").addEventListener("click", () => showView("sets"));
+    document.getElementById("btnStartSprint").addEventListener("click", () => startSprint("solo"));
+    document.getElementById("btnStartFocus").addEventListener("click", () => {
+      state.config.oralSelectedSet = "focus";
+      saveState();
+      showView("oral");
+    });
+
+    // Binder Sets View
+    function renderSets() {
+      const container = document.getElementById("setsContainer");
+      const allSets = buildSetsByBee();
+      document.getElementById("setsFocusCount").textContent = focusBucketWords().length;
+      container.innerHTML = "";
+
+      const activeBee = state.config.setsBeeFilter || "ALL";
+      const hideDone = Boolean(state.config.setsHideCompleted);
+      document.querySelectorAll("#beeFilterPills button").forEach(b => {
+        const isSel = b.dataset.beeFilter === activeBee;
+        b.className = `btn ${isSel ? "btn-primary" : "btn-secondary"} btn-sm`;
+      });
+      document.getElementById("hideCompletedSets").checked = hideDone;
+
+      const beesToShow = activeBee === "ALL" ? ["ONE_BEE", "TWO_BEE", "THREE_BEE"] : [activeBee];
+      let renderedAny = false;
+      beesToShow.forEach(bee => {
+        const fullGroup = allSets.filter(s => s.bee === bee);
+        if (!fullGroup.length) return;
+        const group = hideDone ? fullGroup.filter(s => !state.completedSets[s.key]) : fullGroup;
+        const doneCount = fullGroup.filter(s => state.completedSets[s.key]).length;
+        if (!group.length) return;
+        renderedAny = true;
+        const h = document.createElement("div");
+        h.className = "bee-heading";
+        h.innerHTML = `<span>${bee.replace("_", " ")}</span><span>${doneCount}/${fullGroup.length} checked</span>`;
+        container.appendChild(h);
+
+        group.forEach(s => {
+          const isChecked = Boolean(state.completedSets[s.key]);
+          const seenCount = s.words.filter(isSeen).length;
+          const focusCount = s.words.filter(isFocusWord).length;
+          const safeCount = s.words.filter(isSafeHumanAudio).length;
+
+          const card = document.createElement("div");
+          card.className = `set-card${isChecked ? " done" : ""}`;
+          card.innerHTML = `
+            <div class="row between">
+              <label class="set-check">
+                <input type="checkbox" data-set-check="${s.key}" ${isChecked ? "checked" : ""} />
+                <span>${s.label} <span style="font-weight:400;color:var(--muted);">(#${s.startId}–${s.endId})</span></span>
+              </label>
+              <div class="row" style="gap:6px;">
+                <span class="pill blue">${seenCount}/${s.words.length} seen</span>
+                ${focusCount ? `<span class="pill amber">${focusCount} focus</span>` : ""}
+              </div>
+            </div>
+            <div class="row" style="gap:8px;">
+              <button class="btn btn-secondary btn-sm" data-read="${s.key}">Read & Hear</button>
+              <button class="btn btn-primary btn-sm" data-solo="${s.key}" ${safeCount ? "" : "disabled"}>Solo Test (${safeCount})</button>
+              <button class="btn btn-secondary btn-sm" data-oral="${s.key}">Oral Test</button>
+            </div>
+          `;
+          container.appendChild(card);
+        });
+      });
+
+      container.querySelectorAll("[data-set-check]").forEach(cb => {
+        cb.addEventListener("change", () => {
+          state.completedSets[cb.dataset.setCheck] = cb.checked;
+          saveState(); renderSets();
+        });
+      });
+      container.querySelectorAll("[data-read]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const found = allSets.find(s => s.key === btn.dataset.read);
+          if (found) openReader(found);
+        });
+      });
+      container.querySelectorAll("[data-solo]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const found = allSets.find(s => s.key === btn.dataset.solo);
+          if (found) startSprint("set", found.words.filter(isSafeHumanAudio), found.label);
+        });
+      });
+      if (!renderedAny) {
+        container.innerHTML = '<div class="empty-state">All sets in this filter are checked off! Uncheck <b>Hide completed</b> to review them again.</div>';
+      }
+      container.querySelectorAll("[data-oral]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.config.oralSelectedSet = btn.dataset.oral;
+          saveState(); showView("oral");
+        });
+      });
+    }
+
+    document.querySelectorAll("#beeFilterPills button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.config.setsBeeFilter = btn.dataset.beeFilter;
+        saveState(); renderSets();
+      });
+    });
+    document.getElementById("hideCompletedSets").addEventListener("change", () => {
+      state.config.setsHideCompleted = document.getElementById("hideCompletedSets").checked;
+      saveState(); renderSets();
+    });
+    document.getElementById("btnSetsOpenFocus").addEventListener("click", () => {
+      state.config.oralSelectedSet = "focus";
+      saveState(); showView("oral");
+    });
+
+    // Paper-Style Reader View
+    function openReader(setObj) {
+      activeReaderSet = setObj;
+      document.getElementById("readerTitlePill").textContent = `${setObj.label} (#${setObj.startId}–${setObj.endId})`;
+      const list = document.getElementById("readerList");
+      list.innerHTML = "";
+
+      setObj.words.forEach(rec => {
+        const hasAudio = isSafeHumanAudio(rec);
+        const focused = isFocusWord(rec);
+        const row = document.createElement("div");
+        row.className = "reader-row";
+        row.innerHTML = `
+          <div style="flex:1;min-width:180px;">
+            <div class="reader-word">${rec.word} <span style="font-size:12px;font-weight:500;color:var(--muted);">#${rec.id}</span></div>
+            <div class="reader-meta">${rec.pron_mw || ""}${rec.definition ? " — " + maskTargetWord(rec.definition, rec.word) : ""}</div>
+          </div>
+          <div class="row" style="gap:6px;">
+            ${hasAudio
+              ? `<button class="btn btn-secondary btn-sm" data-play="${rec.id}">▶</button><button class="btn btn-secondary btn-sm" data-slow="${rec.id}">0.8×</button>`
+              : `<a class="btn btn-secondary btn-sm" href="https://www.google.com/search?q=${encodeURIComponent(rec.word + ' pronunciation')}" target="_blank" rel="noopener noreferrer">Google ↗</a>`
+            }
+            <button class="btn ${focused ? "btn-amber" : "btn-secondary"} btn-sm" data-focus="${rec.word}">${focused ? "★ In Focus" : "☆ Focus"}</button>
+          </div>
+        `;
+        list.appendChild(row);
+      });
+
+      list.querySelectorAll("[data-play]").forEach(b => {
+        b.addEventListener("click", () => {
+          const rec = setObj.words.find(w => String(w.id) === b.dataset.play);
+          if (rec) playUrl(rec.audio_url, 1.0);
+        });
+      });
+      list.querySelectorAll("[data-slow]").forEach(b => {
+        b.addEventListener("click", () => {
+          const rec = setObj.words.find(w => String(w.id) === b.dataset.slow);
+          if (rec) playUrl(rec.audio_url, 0.8);
+        });
+      });
+      list.querySelectorAll("[data-focus]").forEach(b => {
+        b.addEventListener("click", () => {
+          const nowFocused = toggleFocusWord(b.dataset.focus);
+          b.className = `btn ${nowFocused ? "btn-amber" : "btn-secondary"} btn-sm`;
+          b.textContent = nowFocused ? "★ In Focus" : "☆ Focus";
+        });
+      });
+
+      showView("reader");
+    }
+
+    document.getElementById("btnReaderBack").addEventListener("click", () => showView("sets"));
+    document.getElementById("btnReaderSolo").addEventListener("click", () => {
+      if (activeReaderSet) startSprint("set", activeReaderSet.words.filter(isSafeHumanAudio), activeReaderSet.label);
+    });
+    document.getElementById("btnReaderOral").addEventListener("click", () => {
+      if (activeReaderSet) {
+        state.config.oralSelectedSet = activeReaderSet.key;
+        saveState(); showView("oral");
+      }
+    });
+
+    // Audio helpers
+    function stopAudio() { if (currentAudio) { currentAudio.pause(); currentAudio = null; } }
+    function playUrl(url, rate = 1.0, onFail = null) {
+      stopAudio();
+      currentAudio = new Audio(url);
+      currentAudio.playbackRate = rate;
+      if ("preservesPitch" in currentAudio) currentAudio.preservesPitch = true;
+      if (onFail) currentAudio.addEventListener("error", onFail, { once: true });
+      return currentAudio.play();
+    }
+
+    function setAudioBlockedState(rec) {
+      audioFailed = true;
+      document.getElementById("audioStatus").textContent = "Audio couldn't load — tap Skip →";
+      document.getElementById("audioErrorBox").classList.remove("hidden");
+      document.getElementById("btnSubmitWord").disabled = true;
+      document.getElementById("spellInput").disabled = true;
+      document.getElementById("btnSkipWord").classList.remove("hidden");
+      const key = rec.word.toLowerCase();
+      if (!state.audioErrorWords.includes(key)) { state.audioErrorWords.push(key); saveState(); }
+    }
+
+    function playWordAudio(rec, rate = null) {
+      const useRate = rate ?? (state.config.defaultSpeed || 1);
+      const status = document.getElementById("audioStatus");
+      if (!isSafeHumanAudio(rec)) { setAudioBlockedState(rec); return; }
+      audioFailed = false;
+      document.getElementById("audioErrorBox").classList.add("hidden");
+      if (!quizChecked) {
+        document.getElementById("btnSubmitWord").disabled = false;
+        document.getElementById("spellInput").disabled = false;
+      }
+      status.textContent = useRate < 1 ? "Playing slow (0.8×)…" : "Playing…";
+      playUrl(rec.audio_url, useRate, () => setAudioBlockedState(rec))
+        .then(() => { status.textContent = useRate < 1 ? "Played at 0.8× — tap ▶ to replay" : "Tap ▶ to replay"; })
+        .catch(() => setAudioBlockedState(rec));
+    }
+
+    // Solo Sprint
+    function startSprint(mode = "solo", customPool = null, customLabel = null) {
+      let pool = [];
+      if (mode === "set" && customPool) {
+        pool = customPool;
+      } else {
+        const sPool = soloPool();
+        const qMode = state.config.soloMode || "unseen";
+        if (qMode === "unseen") {
+          const unseen = sPool.filter(w => !isSeen(w));
+          pool = unseen.length ? unseen : sPool;
+        } else if (qMode === "review") {
+          pool = sPool.filter(w => { const p = state.progress[w.word.toLowerCase()]; return p && !p.retired; });
+        } else {
+          pool = [...sPool].sort(() => Math.random() - 0.5);
+        }
+      }
+      if (!pool.length) { alert("No verified audio words match this set."); return; }
+      quizQueue = pool.slice(0, state.config.sprintSize);
+      quizIndex = 0; quizScore = 0;
+      document.getElementById("quizActiveArea").classList.remove("hidden");
+      document.getElementById("quizDoneArea").classList.add("hidden");
+      showView("quiz");
+      loadQuizCard(true, customLabel);
+    }
+
+    document.getElementById("btnNewSprint").addEventListener("click", () => startSprint("solo"));
+    document.getElementById("btnBackSets").addEventListener("click", () => showView("sets"));
+
+    function loadQuizCard(autoPlay = false, labelOverride = null) {
+      const rec = quizQueue[quizIndex];
+      quizChecked = false; audioFailed = false;
+      document.getElementById("quizCounter").textContent = `Word ${quizIndex + 1} / ${quizQueue.length}`;
+      document.getElementById("quizSetPill").textContent = labelOverride || `#${rec.id} • ${rec.bucket || rec.tier || "—"}`;
+      document.getElementById("quizProgress").style.width = `${(quizIndex / quizQueue.length) * 100}%`;
+      document.getElementById("btnFlagWord").textContent = isFocusWord(rec) ? "★ In Focus" : "☆ Focus";
+      document.getElementById("audioErrorBox").classList.add("hidden");
+
+      document.getElementById("btnClueDef").disabled = !rec.definition;
+      document.getElementById("btnClueOrigin").disabled = !rec.origin;
+      document.getElementById("btnClueSentence").disabled = !rec.sentence;
+      document.getElementById("clueDisplay").innerHTML = "";
+
+      const input = document.getElementById("spellInput");
+      input.value = ""; input.disabled = false; input.focus();
+      document.getElementById("btnSubmitWord").textContent = "Check Spelling";
+      document.getElementById("btnSubmitWord").disabled = false;
+      document.getElementById("btnSkipWord").classList.remove("hidden");
+      document.getElementById("feedbackArea").classList.add("hidden");
+      document.getElementById("feedbackArea").innerHTML = "";
+
+      if (autoPlay) playWordAudio(rec, state.config.defaultSpeed || 1);
+    }
+
+    function advanceQuiz() {
+      stopAudio(); quizIndex++;
+      if (quizIndex >= quizQueue.length) {
+        state.streak++; saveState();
+        document.getElementById("quizActiveArea").classList.add("hidden");
+        document.getElementById("quizDoneArea").classList.remove("hidden");
+        document.getElementById("quizProgress").style.width = "100%";
+        document.getElementById("sprintSummaryText").textContent = `You nailed ${quizScore} out of ${quizQueue.length} words.`;
+      } else { loadQuizCard(true); }
+    }
+
+    document.getElementById("btnPlayAudio").addEventListener("click", () => quizQueue[quizIndex] && playWordAudio(quizQueue[quizIndex]));
+    document.getElementById("btnRepeat").addEventListener("click", () => quizQueue[quizIndex] && playWordAudio(quizQueue[quizIndex], 1.0));
+    document.getElementById("btnSlow").addEventListener("click", () => quizQueue[quizIndex] && playWordAudio(quizQueue[quizIndex], 0.8));
+    document.getElementById("btnSkipWord").addEventListener("click", advanceQuiz);
+
+    function appendClue(label, rawText) {
+      const box = document.getElementById("clueDisplay");
+      if (box.querySelector(`[data-clue="${label}"]`)) return;
+      const div = document.createElement("div");
+      div.className = "clue-box"; div.dataset.clue = label;
+      div.innerHTML = `<strong>${label}</strong>${maskTargetWord(rawText, quizQueue[quizIndex].word)}`;
+      box.appendChild(div);
+    }
+    document.getElementById("btnClueDef").addEventListener("click", () => appendClue("Definition", quizQueue[quizIndex].definition));
+    document.getElementById("btnClueOrigin").addEventListener("click", () => appendClue("Origin", quizQueue[quizIndex].origin));
+    document.getElementById("btnClueSentence").addEventListener("click", () => appendClue("Sentence", quizQueue[quizIndex].sentence));
+
+    document.getElementById("btnFlagWord").addEventListener("click", () => {
+      const rec = quizQueue[quizIndex];
+      const nowFocused = toggleFocusWord(rec.word);
+      document.getElementById("btnFlagWord").textContent = nowFocused ? "★ In Focus" : "☆ Focus";
+    });
+
+    function recordAttempt(rec, isCorrect, typed = "", mode = "solo") {
+      const key = rec.word.toLowerCase(); const today = todayISO();
+      state.progress[key] = state.progress[key] || { correctDays: [], misses: 0, flagged: false, retired: false };
+      const entry = state.progress[key];
+      if (isCorrect) {
+        state.lifetimeCorrect = (state.lifetimeCorrect || 0) + 1;
+        if (!entry.correctDays.includes(today)) entry.correctDays.push(today);
+        if (entry.correctDays.length >= 2) { entry.retired = true; entry.flagged = false; }
+      } else {
+        entry.misses = (entry.misses || 0) + 1;
+        entry.retired = false;
+      }
+      state.logs.push({
+        ts: new Date().toISOString(), kid_id: state.kid_id, mode,
+        word: rec.word, typed, correct: isCorrect, tier: rec.tier, bucket: rec.bucket, audio_source: rec.audio_source
+      });
+      saveState();
+    }
+
+    function buildLetterDiff(expected, typed) {
+      const maxLen = Math.max(expected.length, typed.length);
+      let html = '<div class="diff-row">';
+      for (let i = 0; i < maxLen; i++) {
+        const e = expected[i], t = typed[i];
+        if (e && t && e.toLowerCase() === t.toLowerCase()) html += `<span class="char-box ok">${e}</span>`;
+        else if (e && !t) html += `<span class="char-box miss">${e}</span>`;
+        else if (!e && t) html += `<span class="char-box bad">${t}</span>`;
+        else html += `<span class="char-box miss">${e}</span>`;
+      }
+      return html + "</div>";
+    }
+
+    document.getElementById("quizForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (audioFailed) return;
+      if (quizChecked) { advanceQuiz(); return; }
+      const rec = quizQueue[quizIndex];
+      const typed = document.getElementById("spellInput").value.trim();
+      if (!typed) return;
+      const accepted = [rec.word.toLowerCase()];
+      if (rec.alt_spellings) rec.alt_spellings.split(",").forEach(s => { const v = s.trim().toLowerCase(); if (v) accepted.push(v); });
+      const isCorrect = accepted.includes(typed.toLowerCase());
+      if (isCorrect) quizScore++;
+      recordAttempt(rec, isCorrect, typed, "solo");
+      quizChecked = true;
+      document.getElementById("spellInput").disabled = true;
+      document.getElementById("btnSkipWord").classList.add("hidden");
+      const fb = document.getElementById("feedbackArea"); fb.classList.remove("hidden");
+      fb.innerHTML = isCorrect
+        ? `<div class="feedback-banner correct"><strong>Correct!</strong> ${rec.word}</div>`
+        : `<div class="feedback-banner wrong"><strong>Not quite — added to Focus / Retest</strong>${buildLetterDiff(rec.word, typed)}<div style="font-size:12px;margin-top:10px;opacity:0.85;">Correct spelling: <b>${rec.word}</b></div></div>`;
+      document.getElementById("btnSubmitWord").textContent = quizIndex + 1 === quizQueue.length ? "Finish Sprint" : "Next Word →";
+    });
+
+    // Oral Mode
+    function populateOralSelect() {
+      const sel = document.getElementById("oralSetSelect");
+      const sets = buildSetsByBee();
+      const prev = state.config.oralSelectedSet || "focus";
+      const focus = focusBucketWords();
+      const flagged = oralFlaggedPool();
+
+      let html = `<option value="focus">★ Focus / Retest Bucket · ${focus.length}</option>`;
+      html += `<option value="flagged">Needs Parent (Audio Safety Net) · ${flagged.length}</option>`;
+      sets.forEach(s => {
+        const done = s.words.filter(isSeen).length;
+        const mark = state.completedSets[s.key] ? "✓" : `${done}/${s.words.length}`;
+        html += `<option value="${s.key}">${s.label} (#${s.startId}–${s.endId}) · ${mark}</option>`;
+      });
+      sel.innerHTML = html;
+      const validValues = Array.from(sel.options).map(o => o.value);
+      sel.value = validValues.includes(prev) ? prev : "focus";
+    }
+
+    function renderOral() {
+      populateOralSelect();
+      const chosen = document.getElementById("oralSetSelect").value;
+      const unseenOnly = document.getElementById("oralUnseenOnly").checked;
+      let base = [];
+      if (chosen === "focus") base = focusBucketWords();
+      else if (chosen === "flagged") base = oralFlaggedPool();
+      else {
+        const match = buildSetsByBee().find(s => s.key === chosen);
+        base = match ? match.words : [];
+      }
+      oralList = unseenOnly && chosen !== "focus" ? base.filter(w => !isSeen(w)) : base;
+      oralIndex = 0;
+
+      if (!oralList.length) {
+        document.getElementById("oralCounter").textContent = "0 left";
+        document.getElementById("oralIdPill").textContent = "✓";
+        document.getElementById("oralSourcePill").textContent = "DONE";
+        document.getElementById("oralPosPill").textContent = "—";
+        document.getElementById("oralWord").textContent = "All clear!";
+        document.getElementById("oralPron").textContent = "Pick another Set above or uncheck 'Unseen only'.";
+        document.getElementById("btnOralPlay").disabled = true;
+        document.getElementById("btnOralSlow").disabled = true;
+        document.getElementById("oralToast").textContent = "";
+        return;
+      }
+      renderOralCard(oralList[oralIndex]);
+    }
+
+    function renderOralCard(rec) {
+      const hasAudio = Boolean(rec.audio_url && (rec.audio_source === "MW" || rec.audio_source === "FREE_DICT"));
+      document.getElementById("oralCounter").textContent = `${oralIndex + 1} / ${oralList.length}`;
+      document.getElementById("oralIdPill").textContent = `#${rec.id}`;
+      document.getElementById("oralSourcePill").textContent = (state.audioErrorWords || []).includes(rec.word.toLowerCase()) ? "AUDIO_ERROR" : (rec.audio_source || "—");
+      document.getElementById("oralPosPill").textContent = rec.pos || "—";
+      document.getElementById("oralWord").textContent = rec.word;
+      document.getElementById("oralPron").textContent = rec.pron_mw || "Tap 'Hear on Google ↗' to verify";
+      document.getElementById("btnOralPlay").disabled = !hasAudio;
+      document.getElementById("btnOralSlow").disabled = !hasAudio;
+      document.getElementById("btnOralGoogle").href = `https://www.google.com/search?q=${encodeURIComponent(rec.word + " pronunciation")}`;
+      document.querySelector("#oralDefBox span").textContent = rec.definition ? maskTargetWord(rec.definition, rec.word) : "No definition saved — check Word Club.";
+      document.querySelector("#oralOriginBox span").textContent = rec.origin || "—";
+      document.querySelector("#oralSentenceBox span").textContent = rec.sentence ? maskTargetWord(rec.sentence, rec.word) : "—";
+      document.getElementById("oralToast").textContent = "";
+    }
+
+    document.getElementById("oralSetSelect").addEventListener("change", () => {
+      state.config.oralSelectedSet = document.getElementById("oralSetSelect").value;
+      saveState(); renderOral();
+    });
+    document.getElementById("oralUnseenOnly").addEventListener("change", () => {
+      state.config.oralUnseenOnly = document.getElementById("oralUnseenOnly").checked;
+      saveState(); renderOral();
+    });
+    document.getElementById("btnOralPlay").addEventListener("click", () => oralList[oralIndex] && playUrl(oralList[oralIndex].audio_url, 1.0));
+    document.getElementById("btnOralSlow").addEventListener("click", () => oralList[oralIndex] && playUrl(oralList[oralIndex].audio_url, 0.8));
+    document.getElementById("btnOralPrev").addEventListener("click", () => {
+      if (!oralList.length) return;
+      oralIndex = (oralIndex - 1 + oralList.length) % oralList.length;
+      renderOralCard(oralList[oralIndex]);
+    });
+    document.getElementById("btnOralNext").addEventListener("click", () => {
+      if (!oralList.length) return;
+      oralIndex = (oralIndex + 1) % oralList.length;
+      renderOralCard(oralList[oralIndex]);
+    });
+
+    function gradeOral(isCorrect) {
+      if (!oralList.length || oralBusy) return;
+      oralBusy = true;
+      recordAttempt(oralList[oralIndex], isCorrect, "", "oral");
+      const toast = document.getElementById("oralToast");
+      toast.style.color = isCorrect ? "var(--green)" : "var(--red)";
+      toast.textContent = isCorrect ? "Saved ✓" : "Added to ★ Focus / Retest Bucket";
+      setTimeout(() => {
+        oralBusy = false;
+        if (document.getElementById("oralUnseenOnly").checked && document.getElementById("oralSetSelect").value !== "focus") {
+          renderOral();
+        } else {
+          oralIndex = (oralIndex + 1) % oralList.length;
+          renderOralCard(oralList[oralIndex]);
+          populateOralSelect();
+        }
+      }, 420);
+    }
+    document.getElementById("btnOralGotIt").addEventListener("click", () => gradeOral(true));
+    document.getElementById("btnOralMissed").addEventListener("click", () => gradeOral(false));
+
+    // Parent Dashboard
+    function renderParent() {
+      const sPool = soloPool();
+      const done = masteredCount(sPool);
+      const unseen = sPool.filter(w => !isSeen(w)).length;
+      const activeDays = calcActiveDays();
+      const dailyGoal = unseen ? Math.ceil(unseen / activeDays) : 0;
+      const total = state.logs.length;
+      const correct = state.logs.filter(l => l.correct).length;
+      const acc = total ? Math.round((correct / total) * 100) : null;
+
+      const mw = words.filter(w => w.audio_source === "MW").length;
+      const fd = words.filter(w => w.audio_source === "FREE_DICT").length;
+      const rm = words.filter(w => w.audio_source === "ROOT_MISMATCH").length;
+      const tc = words.filter(w => w.audio_source === "TTS_CHECK").length;
+
+      document.getElementById("pMastered").textContent = done;
+      document.getElementById("pUnseen").textContent = unseen;
+      document.getElementById("pAccuracy").textContent = acc !== null ? `${acc}%` : "—";
+      document.getElementById("pFocus").textContent = focusBucketWords().length;
+      document.getElementById("audioBreakdownText").textContent =
+        `MW: ${mw}  •  FreeDict: ${fd}  •  Oral-only (ROOT_MISMATCH: ${rm}, TTS_CHECK: ${tc})`;
+
+      const badge = document.getElementById("paceStatusBadge");
+      const tipBox = document.getElementById("coachTipBox");
+      const tip = document.getElementById("coachTipText");
+
+      if (total === 0) {
+        badge.className = "pill blue"; badge.textContent = "Ready";
+        tipBox.className = "clue-box green mt-16";
+        tip.textContent = `Target pace: ~${dailyGoal} unseen words/day across ${activeDays} active days to Jan 14.`;
+      } else if (acc >= 85 && focusBucketWords().length <= 15) {
+        badge.className = "pill green"; badge.textContent = "On Track";
+        tipBox.className = "clue-box green mt-16";
+        tip.textContent = `Strong ${acc}% accuracy! Clear Focus / Retest daily and check off completed Sets.`;
+      } else if (acc >= 70) {
+        badge.className = "pill amber"; badge.textContent = "Steady — Focus Review";
+        tipBox.className = "clue-box amber mt-16";
+        tip.textContent = `${acc}% accuracy. Work through the Focus / Retest Bucket (${focusBucketWords().length} words) before unlocking new Sets.`;
+      } else {
+        badge.className = "pill red"; badge.textContent = "Needs Boost";
+        tipBox.className = "clue-box amber mt-16";
+        tip.textContent = `${acc}% accuracy. Switch Default Audio Speed to 0.8× Slow and use Read & Hear before Solo tests.`;
+      }
+
+      const focusEntries = focusBucketWords().slice(0, 8);
+      const topBox = document.getElementById("topMissedBox");
+      if (focusEntries.length) {
+        topBox.classList.remove("hidden");
+        document.getElementById("topMissedText").textContent = focusEntries.map(w => w.word).join("  •  ");
+      } else { topBox.classList.add("hidden"); }
+    }
+
+    document.getElementById("btnExportCsv").addEventListener("click", () => {
+      const headers = ["ts", "kid_id", "mode", "word", "typed", "correct", "tier", "bucket", "audio_source"];
+      const lines = [headers.join(",")];
+      state.logs.forEach(l => lines.push(headers.map(h => JSON.stringify(l[h] ?? "")).join(",")));
+      downloadBlob(lines.join("\n"), `spellbee_log_${todayISO()}.csv`, "text/csv");
+    });
+    document.getElementById("btnExportBackup").addEventListener("click", () => {
+      downloadBlob(JSON.stringify(state, null, 2), `spellbee_backup_${todayISO()}.json`, "application/json");
+    });
+    document.getElementById("restoreInput").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0]; if (!file) return;
+      try {
+        state = { ...structuredClone(defaultState), ...JSON.parse(await file.text()) };
+        saveState(); syncConfigUI(); renderParent(); alert("Progress restored!");
+      } catch { alert("Invalid backup JSON file."); }
+    });
+    document.getElementById("btnResetProgress").addEventListener("click", () => {
+      if (!confirm("Reset all saved progress and practice logs on this device?")) return;
+      state = structuredClone(defaultState); saveState(); syncConfigUI(); renderHome(); renderParent();
+    });
+
+    function downloadBlob(text, filename, type) {
+      const blob = new Blob([text], { type });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a"); a.href = url; a.download = filename; a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    syncConfigUI();
+    renderHome();
+    tryAutoLoadWords();
+  </script>
+</body>
+</html>
