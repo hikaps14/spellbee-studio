@@ -497,6 +497,19 @@
         <span id="audioBreakdownText">—</span>
       </div>
 
+      <div class="clue-box mt-16" id="cloudSyncCard">
+        <strong>Cloud Sync (Google Sheets)</strong>
+        <div class="muted" style="font-size:13px; margin:6px 0 10px;">
+          Safe merge-only backup: <code>attempts</code> is append-only, and <code>progress</code> / Focus words are union-merged across devices.
+        </div>
+        <div class="row" style="gap:8px; align-items:center; flex-wrap:wrap;">
+          <input type="url" id="syncUrlInput" placeholder="https://script.google.com/macros/s/.../exec" style="flex:1; min-width:220px; padding:8px 10px; border:1px solid #E5E5E0; border-radius:8px; font-size:13px; background:#fff;" />
+          <button class="btn btn-primary btn-sm" id="btnSyncPush">Push ↑</button>
+          <button class="btn btn-secondary btn-sm" id="btnSyncPull">Pull ↓</button>
+        </div>
+        <div id="syncStatusText" class="muted" style="font-size:12px; margin-top:8px;">Not synced yet.</div>
+      </div>
+
       <div class="row mt-20">
         <button class="btn btn-primary btn-sm" id="btnExportCsv">Export Log CSV</button>
         <button class="btn btn-secondary btn-sm" id="btnExportBackup">Backup JSON</button>
@@ -1309,6 +1322,144 @@
       URL.revokeObjectURL(url);
     }
 
+    // ==================== SAFE MERGE-ONLY GOOGLE SHEETS SYNC ====================
+    const SYNC_URL_KEY = "spellbee_sync_url";
+    const SYNC_META_KEY = "spellbee_sync_last";
+    const syncUrlEl = document.getElementById("syncUrlInput");
+    const syncStatusEl = document.getElementById("syncStatusText");
+
+    function initSyncUI() {
+      if (!syncUrlEl) return;
+      syncUrlEl.value = localStorage.getItem(SYNC_URL_KEY) || "";
+      const last = localStorage.getItem(SYNC_META_KEY);
+      if (last) syncStatusEl.textContent = "Last synced: " + last;
+      syncUrlEl.addEventListener("change", () => {
+        localStorage.setItem(SYNC_URL_KEY, syncUrlEl.value.trim());
+      });
+    }
+
+    function getActiveFocusCount(prog) {
+      return Object.values(prog || {}).filter(v => (v.flagged || (v.misses > 0)) && !v.retired).length;
+    }
+
+    function logKey(l) {
+      return `${l.ts || ""}|${l.mode || ""}|${(l.word || "").toLowerCase()}|${l.typed || ""}|${Boolean(l.correct)}`;
+    }
+
+    function mergeWordRecord(a, b) {
+      const days = Array.from(new Set([...(a.correctDays || []), ...(b.correctDays || [])])).sort();
+      return {
+        correctDays: days,
+        misses: Math.max(Number(a.misses || 0), Number(b.misses || 0)),
+        flagged: Boolean(a.flagged || b.flagged),
+        retired: Boolean(a.retired || b.retired || days.length >= 2)
+      };
+    }
+
+    function mergeStateFromCloud(cloudState, cloudLogs) {
+      const mergedProg = { ...(state.progress || {}) };
+      for (const [w, rec] of Object.entries((cloudState && cloudState.progress) || {})) {
+        mergedProg[w] = mergedProg[w] ? mergeWordRecord(mergedProg[w], rec) : rec;
+      }
+      const mergedSets = { ...(state.completedSets || {}) };
+      for (const [k, v] of Object.entries((cloudState && cloudState.completedSets) || {})) {
+        mergedSets[k] = Boolean(mergedSets[k] || v);
+      }
+      const seen = new Set((state.logs || []).map(logKey));
+      const mergedLogs = [...(state.logs || [])];
+      for (const l of (cloudLogs || [])) {
+        const k = logKey(l);
+        if (!seen.has(k)) { seen.add(k); mergedLogs.push(l); }
+      }
+      mergedLogs.sort((x, y) => String(x.ts).localeCompare(String(y.ts)));
+
+      state.progress = mergedProg;
+      state.completedSets = mergedSets;
+      state.logs = mergedLogs;
+      state.lifetimeCorrect = Math.max(Number(state.lifetimeCorrect || 0), Number((cloudState && cloudState.lifetimeCorrect) || 0), mergedLogs.filter(l => l.correct).length);
+      state.streak = Math.max(Number(state.streak || 0), Number((cloudState && cloudState.streak) || 0));
+      saveState();
+      syncConfigUI();
+      renderHome();
+      renderParent();
+    }
+
+    async function getSyncUrl() {
+      const url = (syncUrlEl.value || "").trim();
+      if (!url) { alert("Paste your Google Apps Script Web App URL first."); return null; }
+      localStorage.setItem(SYNC_URL_KEY, url);
+      return url;
+    }
+
+    document.getElementById("btnSyncPull").addEventListener("click", async () => {
+      const url = await getSyncUrl(); if (!url) return;
+      syncStatusEl.textContent = "Pulling from Google Sheets...";
+      try {
+        const res = await fetch(`${url}?action=pull`, { method: "GET" });
+        const data = await res.json();
+        if (!data.ok) throw new Error(data.error || "Pull failed");
+        mergeStateFromCloud(data.state, data.logs);
+        const stamp = new Date().toLocaleString();
+        localStorage.setItem(SYNC_META_KEY, stamp);
+        syncStatusEl.textContent = `Pulled & merged (${Object.keys(state.progress).length} words, ${state.logs.length} logs) • ${stamp}`;
+      } catch (err) {
+        syncStatusEl.textContent = "Pull failed: " + err.message;
+      }
+    });
+
+    document.getElementById("btnSyncPush").addEventListener("click", async () => {
+      const url = await getSyncUrl(); if (!url) return;
+      syncStatusEl.textContent = "Checking cloud counts...";
+      try {
+        const checkRes = await fetch(`${url}?action=summary`, { method: "GET" });
+        const summary = await checkRes.json();
+        if (!summary.ok) throw new Error(summary.error || "Could not reach Sheet");
+
+        const localWords = Object.keys(state.progress || {}).length;
+        const localLogs = (state.logs || []).length;
+        const localFocus = getActiveFocusCount(state.progress);
+
+        if (localLogs < (summary.attemptCount || 0) || localWords < (summary.wordCount || 0)) {
+          const ok = confirm(
+            `Safety check:\nCloud has ${summary.wordCount} words (${summary.focusCount} active Focus) and ${summary.attemptCount} logs.\n` +
+            `This device has ${localWords} words (${localFocus} active Focus) and ${localLogs} logs.\n\n` +
+            `Push will MERGE safely (never erase cloud words), or cancel and tap Pull ↓ first. Continue Push?`
+          );
+          if (!ok) { syncStatusEl.textContent = "Push cancelled — tap Pull ↓ to load cloud progress first."; return; }
+        }
+
+        syncStatusEl.textContent = "Pushing & merging to Google Sheets...";
+        const payload = {
+          action: "push",
+          kid_id: state.kid_id || "kid_1",
+          client_ts: new Date().toISOString(),
+          state: {
+            kid_id: state.kid_id || "kid_1",
+            config: state.config,
+            completedSets: state.completedSets,
+            progress: state.progress,
+            streak: state.streak,
+            lifetimeCorrect: state.lifetimeCorrect
+          },
+          logs: state.logs || []
+        };
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!data.ok) throw new Error(data.error || "Push failed");
+        if (data.mergedState) mergeStateFromCloud(data.mergedState, data.logs || []);
+        const stamp = new Date().toLocaleString();
+        localStorage.setItem(SYNC_META_KEY, stamp);
+        syncStatusEl.textContent = `Synced! Appended ${data.appendedLogs} new log(s). Total: ${data.totalWords} words, ${data.totalLogs} logs • ${stamp}`;
+      } catch (err) {
+        syncStatusEl.textContent = "Push failed: " + err.message;
+      }
+    });
+
+    initSyncUI();
     syncConfigUI();
     renderHome();
     tryAutoLoadWords();
