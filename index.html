@@ -637,8 +637,26 @@
       const size = Math.max(10, state.config.setSize || 150);
       const bees = ["ONE_BEE", "TWO_BEE", "THREE_BEE"];
       const allSets = [];
+      // Deterministic seeded shuffle so TWO_BEE / THREE_BEE mix A–Z across ALL sets
+      // while staying identical across tablet, laptop, and page refreshes.
+      function seededShuffle(arr, seed) {
+        const out = [...arr];
+        let s = seed >>> 0;
+        const rand = () => {
+          s = (s * 1664525 + 1013904223) >>> 0;
+          return s / 4294967296;
+        };
+        for (let i = out.length - 1; i > 0; i--) {
+          const j = Math.floor(rand() * (i + 1));
+          [out[i], out[j]] = [out[j], out[i]];
+        }
+        return out;
+      }
+
       bees.forEach(bee => {
-        const list = sortedWords().filter(w => (w.tier || "").toUpperCase() === bee);
+        let list = sortedWords().filter(w => (w.tier || "").toUpperCase() === bee);
+        if (bee === "TWO_BEE") list = seededShuffle(list, 202702);
+        if (bee === "THREE_BEE") list = seededShuffle(list, 202703);
         let idx = 1;
         for (let i = 0; i < list.length; i += size) {
           const slice = list.slice(i, i + size);
@@ -659,7 +677,25 @@
     function activePool() { return sortedWords().filter(w => state.config.buckets.includes(w.bucket || w.tier)); }
     function soloPool() { return activePool().filter(isSafeHumanAudio); }
     function oralFlaggedPool() { return sortedWords().filter(w => !isSafeHumanAudio(w)); }
+    function isMasterFocusWord(rec) {
+      const p = state.progress[rec.word.toLowerCase()];
+      return Boolean(p && (p.misses > 0 || p.flagged));
+    }
     function focusBucketWords() { return sortedWords().filter(isFocusWord); }
+    function masterFocusWords() { return sortedWords().filter(isMasterFocusWord); }
+    function shuffleCopy(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+    function maybeShuffleForBee(arr) {
+      if (!arr.length) return arr;
+      const tier = (arr[0].tier || "").toUpperCase();
+      return (tier === "TWO_BEE" || tier === "THREE_BEE") ? shuffleCopy(arr) : arr;
+    }
 
     function masteredCount(pool) {
       return pool.filter(w => {
@@ -994,7 +1030,13 @@
     function startSprint(mode = "solo", customPool = null, customLabel = null) {
       let pool = [];
       if (mode === "set" && customPool) {
-        pool = customPool;
+        const unseen = customPool.filter(w => !isSeen(w));
+        const unretired = customPool.filter(w => {
+          const p = state.progress[w.word.toLowerCase()];
+          return !p || !p.retired;
+        });
+        const basePool = unseen.length ? unseen : (unretired.length ? unretired : customPool);
+        pool = maybeShuffleForBee(basePool);
       } else {
         const sPool = soloPool();
         const qMode = state.config.soloMode || "unseen";
@@ -1138,9 +1180,11 @@
       const sets = buildSetsByBee();
       const prev = state.config.oralSelectedSet || "focus";
       const focus = focusBucketWords();
+      const masterFocus = masterFocusWords();
       const flagged = oralFlaggedPool();
 
-      let html = `<option value="focus">★ Focus / Retest Bucket · ${focus.length}</option>`;
+      let html = `<option value="focus">★ Active Focus / Retest · ${focus.length}</option>`;
+      html += `<option value="master_focus">Master Focus (Ever Missed) · ${masterFocus.length}</option>`;
       html += `<option value="flagged">Needs Parent (Audio Safety Net) · ${flagged.length}</option>`;
       sets.forEach(s => {
         const done = s.words.filter(isSeen).length;
@@ -1158,12 +1202,14 @@
       const unseenOnly = document.getElementById("oralUnseenOnly").checked;
       let base = [];
       if (chosen === "focus") base = focusBucketWords();
+      else if (chosen === "master_focus") base = masterFocusWords();
       else if (chosen === "flagged") base = oralFlaggedPool();
       else {
         const match = buildSetsByBee().find(s => s.key === chosen);
-        base = match ? match.words : [];
+        base = match ? maybeShuffleForBee(match.words) : [];
       }
-      oralList = unseenOnly && chosen !== "focus" ? base.filter(w => !isSeen(w)) : base;
+      const skipUnseenFilter = chosen === "focus" || chosen === "master_focus";
+      oralList = unseenOnly && !skipUnseenFilter ? base.filter(w => !isSeen(w)) : base;
       oralIndex = 0;
 
       if (!oralList.length) {
